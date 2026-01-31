@@ -1,0 +1,179 @@
+1769777844TS--->a:4:{s:7:"general";a:57:{s:10:"admin_nick";s:5:"admin";s:11:"admin_email";s:18:"sibweb38@gmail.com";s:9:"name_site";s:17:"СПА салон";s:5:"title";s:78:"СПА Место Под Солнцем — SPA салон в Иркутске";s:8:"template";s:7:"default";s:12:"groups_allow";s:3441:"_serialize_a:35:{s:15:"new_module_edit";s:37:"Админ-доступ к new_module";s:16:"edit_users_group";s:82:"Разрешить изменять группу другим участникам";s:21:"edit_users_admin_note";s:69:"Разрешить изменять примечание админа";s:16:"edit_other_users";s:99:"Разрешить изменять анкетные данные других участников";s:15:"edit_self_users";s:74:"Разрешить изменять свои анкетные данные";s:19:"edit_users_password";s:82:"Разрешить изменять пароль других участников";s:18:"edit_add_new_users";s:75:"Разрешить добавлять новых пользователей";s:17:"edit_delete_users";s:60:"Разрешить удалять пользователей";s:16:"edit_page_author";s:44:"Разрешить менять автора";s:17:"admin_users_group";s:71:"Админ-доступ к «Группам и разрешениям»";s:17:"admin_users_users";s:70:"Админ-доступ к «Список пользователей»";s:13:"admin_plugins";s:47:"Админ-доступ к «Плагинам»";s:9:"admin_cat";s:45:"Админ-доступ к «Рубрики»";s:13:"admin_options";s:49:"Админ-доступ к «Настройки»";s:10:"admin_page";s:60:"Админ-доступ к «Страницы-список»";s:14:"admin_page_new";s:62:"Админ-доступ к «Создание страниц»";s:18:"admin_page_publish";s:114:"Разрешить сразу публиковать записи. Иначе только как черновик";s:17:"admin_page_delete";s:50:"Разрешить удалять страницы";s:15:"admin_page_edit";s:74:"Админ-доступ к «Редактирование страниц»";s:21:"admin_page_edit_other";s:81:"Админ-доступ к редактированию чужих страниц";s:14:"admin_sidebars";s:66:"Админ-доступ к настройкам сайдбаров";s:14:"admin_comments";s:70:"Админ-доступ к просмотру комментариев";s:19:"admin_comments_edit";s:80:"Админ-доступ к редактированию комментариев";s:14:"admin_comusers";s:57:"Админ-доступ к «Комментаторам»";s:10:"admin_home";s:71:"Разрешить просмотр информации Консоли";s:12:"editor_files";s:66:"Разрешить доступ к редактору файлов";s:11:"admin_files";s:76:"Админ-доступ к файлам (загрузка, просмотр)";s:20:"admin_plugin_options";s:83:"Админ-доступ к редактированию опций плагинов";s:22:"template_options_admin";s:51:"Доступ к настройкам шаблона";s:21:"friendly_urls_options";s:61:"Админ-доступ к настройкам Friendly URLs";s:15:"open_graph_edit";s:58:"Админ-доступ к настройкам open_graph";s:13:"redirect_edit";s:62:"Админ-доступ к плагину редиректов";s:12:"plugin_ushki";s:37:"Админ-доступ к Ушкам";s:18:"ushki_to_hook_edit";s:61:"Админ-доступ к настройкам ushki to hook";s:24:"xml_sitemap_to_hook_edit";s:63:"Админ-доступ к настройкам «XML Sitemap»";}";s:14:"active_plugins";s:228:"_serialize_a:10:{i:0;s:13:"friendly_urls";i:1;s:10:"open_graph";i:2;s:10:"pagination";i:3;s:8:"redirect";i:4;s:7:"run_php";i:5;s:7:"sitemap";i:6;s:10:"text_block";i:7;s:5:"ushki";i:8;s:13:"ushki_to_hook";i:9;s:11:"xml_sitemap";}";s:16:"description_site";s:0:"";s:11:"description";s:297:"Широкий спектр семейных услуг SPA в Иркутске. Идеальное место для релаксации! Эффективные программы коррекции фигуры, массаж, баня и многое другое. Звони! 8 (395) 249-98-99";s:19:"description_of_page";s:2:"50";s:16:"title_pagination";s:25:" - страница [NUM]";s:9:"time_zone";s:4:"0.00";s:11:"jquery_load";s:4:"head";s:18:"admin_email_server";s:14:"admin@spa38.ru";s:14:"comments_email";s:0:"";s:34:"template_email_message_new_comment";s:755:"Новый комментарий на "{{ $page_title }}"
+{{ $comment_url }} 
+ 
+{% if (!$comments_approved) : %}
+Комментарий требует модерации: {{ $edit_link }} 
+ 
+{% endif %}
+Автор IP: {{ $comment_ip }} 
+Referer: {{ $comment_referer }} 
+Дата: {{ $comment_date }} 
+ 
+{% if ($user) : %}
+Пользователь: {{ $user_id }} 
+{% endif %}
+{% if ($comuser) : %}
+Комюзер: id={{ $comuser_id }}, ник: {{ $comuser_nik }}, email: {{ $comuser_email }} 
+Профиль: {{ $comuser_url }} 
+{% endif %}
+{% if ($anonim) : %}
+Аноним: {{ $anonim }} 
+{% endif %}
+ 
+Текст:
+{{ $comment_content }} 
+ 
+Администрировать комментарий вы можете по ссылке:
+{{ $edit_link }} 
+";s:34:"template_email_message_new_comuser";s:1147:"{% if ($activate_auto) : %}
+Спасибо за регистрацию на сайте "{{ $name_site }}" — {{ $site_url }} 
+ 
+Ваша страница:
+{{ $comuser_url }} 
+ 
+Ваш код активации:
+{{ $activate_key }} 
+ 
+Сохраните это письмо, поскольку код активации может понадобиться для смены пароля.
+{% else: %}
+Вы или кто-то еще зарегистрировал ваш адрес на сайте "{{ $name_site }}" — {{ $site_url }} 
+ 
+Если это действительно сделали вы, то вам нужно подтвердить эту регистрацию. Для этого следует пройти по ссылке:
+{{ $comuser_url }} 
+ 
+И ввести следующий код для активации:
+{{ $activate_key }} 
+ 
+(Сохраните это письмо, поскольку код активации может понадобиться для смены пароля.)
+ 
+Если же регистрацию выполнили не вы, то просто удалите это письмо.
+{% endif %}";s:28:"subscribe_message_my_comment";s:1:"1";s:27:"new_comment_anonim_moderate";s:1:"1";s:28:"new_comment_comuser_moderate";s:1:"1";s:20:"allow_comment_anonim";s:1:"1";s:22:"allow_comment_comusers";s:1:"1";s:11:"show_avatar";s:1:"1";s:17:"form_comment_easy";s:1:"1";s:10:"rules_site";s:0:"";s:20:"email_comments_level";s:1:"1";s:24:"allow_comments_subscribe";s:1:"1";s:28:"form_comment_anonim_moderate";s:84:"Комментарий будет опубликован после проверки";s:19:"form_comment_anonim";s:54:"Используйте нормальные имена";s:20:"form_comment_comuser";s:0:"";s:25:"comment_other_system_code";s:0:"";s:14:"admin_template";s:7:"default";s:22:"admin_template_profile";s:0:"";s:10:"admin_lang";s:0:"";s:20:"admin_menu_favorites";s:0:"";s:20:"admin_block_for_home";s:0:"";s:13:"resize_images";s:4:"1200";s:25:"upload_resize_images_type";s:5:"width";s:28:"upload_resize_images_quality";s:2:"90";s:15:"size_image_mini";s:3:"150";s:22:"size_image_mini_height";s:3:"150";s:18:"upload_type_resize";s:23:"resize_full_crop_center";s:15:"image_mini_type";s:1:"1";s:14:"watermark_type";s:1:"1";s:16:"admin_view_files";s:4:"mini";s:16:"admin_sort_files";s:8:"name_asc";s:23:"admin_files_field_count";s:1:"3";s:13:"allowed_types";s:112:"mp3|gif|jpg|jpeg|png|svg|zip|txt|rar|doc|rtf|pdf|html|htm|css|xml|odt|avi|wmv|flv|swf|wav|xls|7z|gz|bz2|tgz|webp";s:13:"cache_dinamic";s:1:"0";s:28:"subscribe_other_comments_ban";s:1:"0";s:42:"new_comment_comuser_moderate_first_comment";s:1:"0";s:25:"allow_comment_comuser_url";s:1:"0";s:22:"comusers_activate_auto";s:1:"0";s:20:"comment_other_system";s:1:"0";s:29:"comment_other_system_standart";s:1:"0";s:13:"use_watermark";s:1:"0";s:18:"use_watermark_mini";s:1:"0";}s:7:"default";a:79:{s:16:"default_profiles";s:50:"_serialize_a:1:{i:0;s:21:"fontawesome5-lazy.css";}";s:14:"fonts_template";s:67:"_serialize_a:2:{i:0;s:12:"opensans.css";i:1;s:14:"robotoslab.css";}";s:13:"menu_template";s:12:"menu1alt.css";s:14:"theme_template";s:11:"default.css";s:17:"header_component1";s:1:"0";s:17:"footer_component2";s:1:"0";s:14:"file1_use_tmpl";s:1:"1";s:14:"file2_use_tmpl";s:1:"1";s:30:"template_set_component_options";s:1:"1";s:17:"home_units_enable";s:1:"1";s:10:"home_units";s:0:"";s:22:"home_units_file_enable";s:1:"1";s:21:"main_template_default";s:10:"no-sidebar";s:18:"main_template_home";s:9:"page-home";s:13:"info-top_home";s:0:"";s:18:"main_template_page";s:10:"no-sidebar";s:13:"info-top_page";s:0:"";s:22:"main_template_category";s:0:"";s:17:"info-top_category";s:0:"";s:13:"category_unit";s:0:"";s:21:"category_unit_default";s:0:"";s:13:"category_sort";s:0:"";s:17:"main_template_tag";s:0:"";s:12:"info-top_tag";s:0:"";s:21:"main_template_archive";s:0:"";s:16:"info-top_archive";s:0:"";s:20:"main_template_author";s:0:"";s:15:"info-top_author";s:0:"";s:18:"main_template_slug";s:0:"";s:18:"main_template_type";s:0:"";s:13:"info-top_slug";s:0:"";s:8:"my_style";s:0:"";s:20:"image_for_page_width";s:3:"280";s:21:"image_for_page_height";s:3:"210";s:24:"image_for_page_css_class";s:0:"";s:19:"image_for_page_link";s:1:"1";s:6:"social";s:0:"";s:17:"header_component2";s:1:"0";s:17:"header_component3";s:1:"0";s:17:"header_component4";s:1:"0";s:17:"header_component5";s:1:"0";s:17:"footer_component1";s:1:"0";s:17:"footer_component3";s:1:"0";s:17:"footer_component4";s:1:"0";s:17:"footer_component5";s:1:"0";s:24:"custom_header_components";s:0:"";s:24:"custom_footer_components";s:0:"";s:18:"thumb_width_height";s:16:"640/480, 800/600";s:12:"cart_enabled";s:1:"1";s:10:"any1_block";s:0:"";s:17:"any1_rules_output";s:0:"";s:10:"any2_block";s:0:"";s:17:"any2_rules_output";s:0:"";s:10:"file1_file";s:0:"";s:18:"file1_rules_output";s:0:"";s:10:"file2_file";s:0:"";s:18:"file2_rules_output";s:0:"";s:21:"footer-copy-stat-text";s:117:"&copy; [NAME_SITE], [YEAR]. Работает на <a href="https://max-3000.com/">MaxSite CMS</a> [STATISTIC] [LOGIN]";s:26:"footer-copy-stat-container";s:65:"bg-primary800 t-primary100 t90 pad20-tb links-no-color hide-print";s:22:"footer-copy-stat-delim";s:3:" | ";s:22:"footer-copy-stat-rules";s:0:"";s:12:"header6-logo";s:133:"<div class="mar20-tb"><a class="t200 im-rocket t-primary700 hover-t-primary600 hover-no-underline" href="[siteurl]">MF Site</a></div>";s:20:"header6-rules_output";s:0:"";s:12:"header7-logo";s:132:"<div><a class="hover-no-underline" href="[siteurl]"><img src="[template_url]assets/images/logos/3.png" width="150" alt=""></a></div>";s:12:"header7-site";s:128:"<h1 class="mar0 t250 t-robotoslab t-bold t-primary700">[name_site]</h1>
+<div class="mar5-tb t-gray600">[description_site]</div>";s:12:"header7-menu";s:18:"bg-gray100 mar10-t";s:20:"header7-social_class";s:33:"t120 t-gray600 hover-t-primary600";s:20:"header7-rules_output";s:0:"";s:16:"header11-options";s:1822:": Секция [site] обязательная
+: Секции [block] — вывод произвольного блока
+:     design - номер дизайна (будет зависеть какие опции используются)
+:     class — класс контейнера
+:     html — основной html-код вывода
+:     block1 — дополнительный блок
+: Секции [icon] — блоки иконок
+
+[site]
+class = bg-white bor3 bor-solid-b bor-gray100
+icon = im-rocket t200 t-primary800
+name = <div class="t-robotoslab t160 t-primary700">[name_site]</div>
+description = <div class="t-gray600">[description_site]</div>
+menu = bg-primary200
+effect = 1
+[/site]
+
+[block]
+class = t-center-tablet
+html = <div><a class="im-phone t-bold t120 t-primary700 hover-t-primary600" href="tel:+123123123">+00 (012) 345-67-89</a></div><div>Время работы: 9:00 - 17:00</div>
+design = 1
+[/block]
+
+[block]
+class = mar20-rl
+html = <div><a class="t-primary700 hover-t-primary600" href="[siteurl]contact">my@site.com</a></div><div class="t-nowrap"><address>Франция, г. Париж</address></div>
+block1 = <i class="im-envelope t180 t-primary700"></i>
+design = 2
+[/block]
+
+[icon]
+class = im-skype t200 t-gray400 hover-t-cyan700
+href = skype://123123123
+title = Позвонить по Skype
+[/icon]
+
+[icon]
+class = im-whatsapp t200 t-gray400 hover-t-green700
+href = https://wa.me/123123123
+title = Позвонить по Whatsapp
+[/icon]
+
+[icon]
+class = im-telegram t200 t-gray400 hover-t-blue700
+href = https://t.me/USER
+title = Связаться через Telegam
+[/icon]
+
+[icon]
+class = im-viber t200 t-gray400 hover-t-purple700
+href = viber://chat?number=123123123
+title = Связаться через Viber
+[/icon]";s:21:"header11-rules_output";s:0:"";s:11:"lightslider";s:908:"[options]
+block_start = <div class="layout-center-wrap"><div class="layout-wrap pad10-tb">
+block_end = </div></div>
+[/options]
+
+[js]
+item: 1,
+auto: true,
+loop: true,
+speed: 1000,
+pause: 4000,
+mode: "slide",
+[/js]
+
+[slide]
+<div class="h400px h200px-tablet bor1 bor-solid bor-gray600" style="background-image: url(https://picsum.photos/1200/400?image=1015);"><div class="t-white t-center t250 mar100-t t-shadow">Тext</div></div>
+[/slide]
+
+[slide]
+<div class="h400px h200px-tablet bor1 bor-solid bor-gray600" style="background-image: url(https://picsum.photos/1200/400?image=1045);"><div class="t-white t-center t250 mar100-t t-shadow">Тext</div></div>
+[/slide]
+
+[slide]
+<div class="h400px h200px-tablet bor1 bor-solid bor-gray600" style="background-image: url(https://picsum.photos/1200/400?image=1036);"><div class="t-white t-center t250 mar100-t t-shadow">Тext</div></div>
+[/slide]";s:24:"lightslider_rules_output";s:0:"";s:15:"module1-modules";s:0:"";s:11:"module1-dir";s:0:"";s:13:"module1-rules";s:15:"is_type('home')";s:15:"module2-modules";s:0:"";s:11:"module2-dir";s:0:"";s:13:"module2-rules";s:0:"";s:15:"enable_sidebar2";s:1:"0";}s:9:"templates";a:52:{s:15:"home_limit_post";s:1:"7";s:14:"home_full_text";s:1:"1";s:10:"home_order";s:17:"page_date_publish";s:14:"home_order_asc";s:4:"desc";s:12:"home_page_id";s:1:"0";s:11:"home_cat_id";s:1:"0";s:19:"home_exclude_cat_id";s:0:"";s:16:"home_page_id_top";s:1:"0";s:12:"home_text_do";s:0:"";s:15:"home_cache_time";s:1:"0";s:10:"limit_post";s:1:"7";s:14:"limit_post_rss";s:1:"7";s:14:"comments_count";s:2:"10";s:22:"category_show_rss_text";s:1:"0";s:18:"category_full_text";s:1:"1";s:13:"tag_full_text";s:1:"1";s:17:"archive_full_text";s:1:"1";s:16:"author_full_text";s:1:"1";s:8:"top_menu";s:141:"| Главная
+page/about | О сайте
+comments | Комментарии
+contact | Контакты
+sitemap | Архив
+feed | RSS";s:5:"menu2";s:16:"| Главная";s:5:"menu3";s:0:"";s:6:"social";s:0:"";s:14:"home_last_page";s:1:"0";s:14:"home_cat_block";s:1:"0";s:24:"default_description_home";s:1:"0";s:28:"default_description_home_cat";s:1:"0";s:8:"full_rss";s:1:"0";s:23:"page_404_http_not_found";s:1:"1";s:17:"default_canonical";s:1:"1";s:16:"page_view_enable";s:1:"1";s:12:"comusers_url";s:1:"1";s:15:"leave_a_comment";s:40:"Оставьте комментарий!";s:21:"default_favicon_admin";s:12:"favicon1.png";s:16:"page_other_pages";s:33:"Еще записи по теме";s:22:"page_other_pages_limit";s:1:"6";s:22:"page_other_pages_order";s:17:"page_date_publish";s:26:"page_other_pages_order_asc";s:6:"random";s:25:"page_other_pages_algoritm";s:3:"all";s:26:"page_other_pages_type_page";s:0:"";s:13:"title_contact";s:27:"Обратная связь";s:12:"form_contact";s:883:"[form]
+
+[options]
+email = admin@site.com
+[/options]
+
+[field]
+require = 1
+type = select
+description = Тема письма
+values = Пожелания по сайту # Нашел ошибку на сайте # Подскажите, пожалуйста
+default = Пожелания по сайту
+subject = 1
+[/field]
+
+[field]
+require = 1
+type = text
+description = Ваше имя
+placeholder = Ваше имя
+[/field]
+
+[field]
+require = 1
+type = text
+clean = email
+description = Ваш email
+placeholder = Ваш email
+from = 1
+[/field]
+
+[field]
+require = 0
+type = url
+description = Сайт
+tip = Вы можете указать адрес своего сайта (если есть)
+placeholder = Адрес сайта
+[/field]
+
+[field]
+require = 1
+type = textarea
+description = Ваш вопрос
+placeholder = О чем вы хотите написать?
+[/field]
+
+[/form]";s:12:"prew_contact";s:0:"";s:12:"post_contact";s:0:"";s:13:"gravatar_type";s:0:"";s:13:"gravatar_size";s:2:"80";s:13:"gravatar_only";s:1:"1";s:4:"more";s:13:"Далее...";s:15:"default_favicon";s:12:"favicon1.png";s:19:"page_status_default";s:7:"publish";s:17:"use_html_compress";s:1:"0";s:15:"remove_protocol";s:1:"0";s:25:"page_other_pages_is_image";s:1:"0";}s:7:"plugins";a:2:{s:20:"plugin_friendly_urls";s:283:"_serialize_a:7:{s:16:"non-default-urls";s:1:"1";s:10:"pages-urls";s:23:"/{cat-slug}/{page-slug}";s:17:"pages-urls-no-cat";s:12:"/{page-slug}";s:15:"categories-urls";s:12:"/{cat-slug}/";s:14:"next-slug-tmpl";s:0:"";s:12:"sitemap-mode";s:3:"off";s:19:"sitemap-index-links";s:4:"1000";}";s:8:"redirect";s:207:"_serialize_a:2:{s:3:"all";s:151:"https://spa38.ru/medovyj-massazh | https://spa38.ru/anticelljulitnyj-massazh#medovii-massaje | 301
+https://spa38.ru/blog/ | https://spa38.ru/blog | 301";s:6:"all404";s:0:"";}";}}

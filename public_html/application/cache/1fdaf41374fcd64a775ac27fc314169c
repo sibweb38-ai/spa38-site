@@ -1,0 +1,77 @@
+1769819918TS--->s:5409:"_serialize_a:2:{s:8:"kontakty";s:2:"14";i:14;a:57:{s:7:"page_id";s:2:"14";s:12:"page_type_id";s:1:"2";s:14:"page_id_parent";s:1:"0";s:13:"page_id_autor";s:1:"1";s:10:"page_title";s:23:"Контакты СПА";s:12:"page_content";s:2869:"<div class="col-xs-12 text-center">
+        <h1 class="uppercase dosis paddtop1">Контакты СПА</h1>
+        <div class="title-line-5"><img src="assets/images/364.png" alt=""></div>
+</div>
+
+  <div class="clearfix"></div>
+
+
+<div class="flex flex-wrap">
+  <div class="w50 w50-tablet w100-phone pad20">
+ 
+ <div style="margin-top: 40px">
+<h2>Найти нас просто</h2>
+</div>
+<ul class="no-border">
+            <li><i class="fa fa-angle-right"></i> г. Иркутск</li>
+            <li><i class="fa fa-angle-right"></i> ул. Байкальская, 253/1</li>
+            <li><a href="tel:+79242934899"><i class="fa fa-angle-right"></i> +7 924 293 48 99</a></li>
+</ul>   
+
+  </div>
+  <div class="w50 w50-tablet w100-phone pad20">
+ 
+ <div style="margin-top: 40px">
+<h2>Мы в соц. сетях</h2>
+</div>
+
+<!-- <a href="https://www.instagram.com/spa.irkutsk/?hl=ru" target="_blank">
+  <img width="270" src="assets/images/spa-insta.png" alt="insta">
+</a>   --> 
+
+<a href="https://vk.com/spai.rkutsk" target="_blank">
+  <img width="100" src="assets/images/vk.png" alt="vk">
+</a>
+
+
+  </div>
+</div>
+
+
+<div class="flex flex-wrap">
+	<div class="w100">
+
+<div style="margin-top: 40px">
+<h2>Мы на карте</h2>
+</div>
+<script charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Ae5057b9f078041061a31f917eb512ea9192c69721eee4b85d11f3138c2fb8119&amp;width=100%25&amp;height=400&amp;lang=ru_RU&amp;scroll=true"></script>
+
+ 
+<!-- <div style="margin-top: 60px">
+<h3 class="uppercase dosis paddtop1">Внимание!</h3>       
+<div class="font-top" style="font-weight: bold; color: black; font-size: 2em;">С 1 июля СПА-центр «Место под солнцем» закрывается на ремонтные работы.</div>
+<div class="font-top" style="font-weight: bold; color: black; font-size: 2em;">Работаем с 1 сентября!</div>
+</div>
+<p class="text-black t200">Подарочные сертификаты можно приобрести <a style="text-decoration: underline;" class="text-black t200" target="_blank" href="/sertifikat">тут</a></p>   -->
+
+
+
+ <div style="margin-top: 40px"> 
+ <h2>Форма для обратной связи</h2>	 
+ </div> 
+
+ <div id="form_149067_1"></div> 
+ <script> 
+    (function (d, w, c) { 
+        (w[c] = w[c] || []).push({formId:149067,host:"formdesigner.ru",formHeight:430, el: "form_149067_1",center: 1,scroll: 0}); 
+        var s = d.createElement("script"), g = "getElementsByTagName"; 
+        s.type = "text/javascript"; s.charset="UTF-8"; s.async = true; 
+        s.src = (d.location.protocol == "https:" ? "https:" : "http:")+"//formdesigner.ru/js/iform.js?v=0.0.2"; 
+        var h=d[g]("head")[0] || d[g]("body")[0]; 
+        h.appendChild(s); 
+    })(document, window, "fdforms"); 
+ </script>		 
+ </div> 
+	
+	
+</div>";s:13:"page_content2";N;s:17:"page_date_publish";s:19:"2025-10-07 14:54:58";s:14:"page_date_dead";s:19:"2008-01-01 00:00:00";s:18:"page_last_modified";s:19:"2025-11-09 08:25:59";s:11:"page_status";s:7:"publish";s:15:"page_menu_order";s:1:"0";s:9:"page_slug";s:8:"kontakty";s:15:"page_view_count";s:3:"686";s:11:"page_rating";s:1:"0";s:17:"page_rating_count";s:1:"0";s:13:"page_password";s:0:"";s:18:"page_comment_allow";s:1:"0";s:15:"page_ping_allow";s:1:"0";s:15:"page_feed_allow";s:1:"0";s:19:"page_min_user_level";s:1:"0";s:16:"page_allow_group";s:1:"0";s:9:"page_lang";s:0:"";s:8:"users_id";s:1:"1";s:11:"users_login";s:5:"admin";s:14:"users_password";s:32:"f90f7504fbbdf227c2c3bbde1edf166d";s:15:"users_levels_id";s:2:"10";s:15:"users_groups_id";s:1:"1";s:16:"users_first_name";s:0:"";s:15:"users_last_name";s:0:"";s:9:"users_nik";s:5:"admin";s:20:"users_count_comments";s:1:"0";s:9:"users_icq";s:0:"";s:11:"users_email";s:18:"sibweb38@gmail.com";s:9:"users_url";s:0:"";s:9:"users_msn";s:0:"";s:11:"users_jaber";s:0:"";s:11:"users_skype";s:0:"";s:18:"users_date_registr";s:19:"2025-10-07 17:37:30";s:16:"users_date_birth";s:19:"1970-01-01 00:00:00";s:16:"users_last_visit";s:19:"2026-01-22 11:36:56";s:16:"users_avatar_url";s:0:"";s:17:"users_description";s:0:"";s:17:"users_ip_register";s:9:"127.0.0.1";s:17:"users_show_smiles";s:1:"1";s:21:"users_show_wis_editor";s:1:"1";s:15:"users_time_zone";s:4:"7200";s:14:"users_language";s:2:"ru";s:11:"users_skins";s:0:"";s:12:"users_notify";s:1:"0";s:16:"users_admin_note";s:0:"";s:21:"users_activate_string";s:0:"";s:18:"users_activate_key";s:0:"";s:11:"users_rules";N;s:14:"page_type_name";s:6:"static";s:14:"page_type_desc";s:37:"Постоянные страницы";s:9:"page_meta";a:6:{s:5:"title";s:98:"Контакты СПА Место Под Солнцем в Иркутске - СПА номер 1";s:11:"description";s:262:"Найти нас просто: г. Иркутск, Байкальская ул., 253/1, тел: 8 (395) 249-98-99. СПА центр "Место под Солнцем" - широкий выбор услуг для семейного отдыха! Звоните";s:15:"info-top-custom";s:11:"no-info.php";s:14:"parser_content";s:4:"none";s:17:"page_css_profiles";s:4:"none";s:21:"show_page_other_pages";s:1:"0";}}}";

@@ -1,0 +1,240 @@
+1769807005TS--->s:41164:"_serialize_a:2:{s:10:"prajs-list";s:2:"15";i:15;a:57:{s:7:"page_id";s:2:"15";s:12:"page_type_id";s:1:"2";s:14:"page_id_parent";s:1:"0";s:13:"page_id_autor";s:1:"1";s:10:"page_title";s:34:"Прайс Лист - услуги";s:12:"page_content";s:38605:" <h1>Прайс-лист «Место под солнцем»</h1>
+
+<!-- Навигация по прайсу -->
+<div style="background: #4a5c7a; background: linear-gradient(45deg, #4a5c7a 0%, #6a7c95 100%); padding: 25px; border-radius: 10px; margin: 25px 0; border: 2px solid #ddd;">
+    <h3 style="color: white; text-align: center; margin-bottom: 20px; font-size: 22px; font-weight: bold; text-shadow: 1px 1px 2px rgba(0,0,0,0.3);">Быстрая навигация по прайсу</h3>
+    
+    <div class="nav-container" style="display: flex; flex-wrap: wrap; gap: 15px;">
+        
+        <!-- СПА-услуги -->
+        <div class="nav-section" style="flex: 1; min-width: 280px; background: rgba(255,255,255,0.2); border-radius: 8px; padding: 15px;">
+            <h4 style="color: #fff; margin: 0 0 12px 0; font-size: 16px; border-bottom: 1px solid rgba(255,255,255,0.4); padding-bottom: 5px;">СПА-услуги</h4>
+            <div>
+                <a href="#relax-zone" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Релакс зона</a>
+                <a href="#special-conditions" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Выкуп зала</a>
+                <a href="#rental" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Аренда</a>
+                <a href="#bath-ceremonies" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Банные церемонии</a>
+                <a href="#massage" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Массаж</a>
+                <a href="#spa-programs" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• СПА-программы</a>
+                <a href="#starvac" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Массаж Старвак</a>
+            </div>
+        </div>
+
+        <!-- Напитки -->
+        <div class="nav-section" style="flex: 1; min-width: 280px; background: rgba(255,255,255,0.2); border-radius: 8px; padding: 15px;">
+            <h4 style="color: #fff; margin: 0 0 12px 0; font-size: 16px; border-bottom: 1px solid rgba(255,255,255,0.4); padding-bottom: 5px;">Напитки</h4>
+            <div>
+                <a href="#fresh" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Фреш</a>
+                <a href="#lemonade" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Лимонад</a>
+                <a href="#milkshake" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Милкшейк</a>
+                <a href="#smoothie" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Смузи</a>
+                <a href="#drinks" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Напитки</a>
+                <a href="#coffee" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Кофе</a>
+                <a href="#author-tea" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Авторский чай</a>
+                <a href="#tea-pot" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Чай в чайнике</a>
+            </div>
+        </div>
+
+        <!-- Еда -->
+        <div class="nav-section" style="flex: 1; min-width: 280px; background: rgba(255,255,255,0.2); border-radius: 8px; padding: 15px;">
+            <h4 style="color: #fff; margin: 0 0 12px 0; font-size: 16px; border-bottom: 1px solid rgba(255,255,255,0.4); padding-bottom: 5px;">Еда</h4>
+            <div>
+                <a href="#snacks" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Закуски</a>
+                <a href="#salads" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Салаты</a>
+                <a href="#hot-dishes" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Горячие блюда</a>
+                <a href="#bowls" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Боулы</a>
+                <a href="#rolls" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Роллы</a>
+                <a href="#desserts" style="color: #e6f3ff; text-decoration: none; padding: 4px 8px; display: block; border-radius: 4px; margin: 2px 0;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.2)'" onmouseout="this.style.backgroundColor='transparent'">• Десерты</a>
+            </div>
+        </div>
+        
+    </div>
+    
+    <style>
+    @media (max-width: 768px) {
+        .nav-container {
+            flex-direction: column !important;
+        }
+        .nav-section {
+            min-width: auto !important;
+            margin-bottom: 10px;
+        }
+    }
+    </style>
+    
+    <div style="text-align: center; margin-top: 15px;">
+        <p style="color: rgba(255,255,255,0.9); font-style: italic; margin: 0; font-size: 14px;">Нажмите на любой раздел для быстрого перехода</p>
+    </div>
+</div>
+
+    <h2 id="spa-services">Прайс на услуги</h2>
+    <table class="price-table">
+        <thead>
+            <tr>
+                <th style="color: white;">Наименование и описание</th>
+                <th style="color: white;">Детали</th>
+                <th style="color: white;">Цена (руб.)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="group-header" id="relax-zone"><td colspan="3">Посещение релакс зоны (Бассейн / Сауна / Хаммам)</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">СПА взрослый будний день</div></td><td data-label="Детали">c 11:00-17:00 (1 час)</td><td data-label="Цена" class="price">550</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">СПА взрослый будний день</div></td><td data-label="Детали">c 17:00-22:00 (1 час)</td><td data-label="Цена" class="price">600</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">СПА взрослый выходной день</div></td><td data-label="Детали">1 час</td><td data-label="Цена" class="price">650</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">СПА детский (3-12лет)</div></td><td data-label="Детали">1 час</td><td data-label="Цена" class="price">400</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">СПА пенсионный</div><div class="item-description">Льготное посещение в будни.</div></td><td data-label="Детали">с 11:00 до 15:00 (1 час)</td><td data-label="Цена" class="price">400</td></tr>
+
+            <tr class="group-header" id="special-conditions"><td colspan="3">Специальные условия: выкуп зала до 15 человек (от 2-х часов)</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">В будний день</div></td><td data-label="Детали">Цена за 1 час</td><td data-label="Цена" class="price">6500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">В выходной день</div></td><td data-label="Детали">Цена за 1 час</td><td data-label="Цена" class="price">7500</td></tr>
+
+            <tr class="group-header" id="rental"><td colspan="3">Аренда</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Халат взрослый</div></td><td data-label="Детали">-</td><td data-label="Цена" class="price">250</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Халат детский</div></td><td data-label="Детали">-</td><td data-label="Цена" class="price">150</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Полотенце махровое</div></td><td data-label="Детали">-</td><td data-label="Цена" class="price">200</td></tr>
+
+            <tr class="group-header" id="bath-ceremonies"><td colspan="3">Банные церемонии</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Классическое парение</div><div class="item-description">Дубовыми вениками, с укрыванием головы пихтовыми вениками.</div></td><td data-label="Детали">20 мин</td><td data-label="Цена" class="price">2500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Парение для взрослого и ребенка</div></td><td data-label="Детали">15 мин</td><td data-label="Цена" class="price">2800</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Мыльный массаж с рукавичкой Кессе</div></td><td data-label="Детали">30 мин</td><td data-label="Цена" class="price">2800</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Пилинг тела</div></td><td data-label="Детали">20 мин</td><td data-label="Цена" class="price">1800</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Скрабирование медово-кофейное</div></td><td data-label="Детали">20 мин</td><td data-label="Цена" class="price">1800</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Мужское комбо</div><div class="item-description">Парение + массаж тела.</div></td><td data-label="Детали">70 мин</td><td data-label="Цена" class="price">4500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Комплекс «ИММУННЫЙ»</div><div class="item-description">Парение, скрабирование и медовое растирание.</div></td><td data-label="Детали">60 мин</td><td data-label="Цена" class="price">3800</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Программа «ЦАРСКИЙ УХОД»</div><div class="item-description">Парение, пилинг, маска для тела, расслабляющий массаж на все тело, чай «Банный».</div></td><td data-label="Детали">120 мин</td><td data-label="Цена" class="price">6400</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Программа «БОДРОСТЬ»</div><div class="item-description">Парение, скрабирование, массаж на все тело, чай «банный».</div></td><td data-label="Детали">105 мин</td><td data-label="Цена" class="price">5500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Программа для двоих «КЛАССИЧЕСКАЯ»</div><div class="item-description">Парение в паре, релакс-зона с бассейном 1 час, массаж всего тела каждому.</div></td><td data-label="Детали">150 мин</td><td data-label="Цена" class="price">8500</td></tr>
+            
+            <tr class="group-header" id="massage"><td colspan="3">Массаж</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Классический массаж тела</div></td><td data-label="Детали">50 мин</td><td data-label="Цена" class="price">2500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Массаж тела</div></td><td data-label="Детали">90 мин</td><td data-label="Цена" class="price">3800</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Массаж лица</div></td><td data-label="Детали">50 мин</td><td data-label="Цена" class="price">2500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Расслабляющий массаж тела</div></td><td data-label="Детали">50 мин</td><td data-label="Цена" class="price">2500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Моделирующий массаж</div><div class="item-description">Бедра, ягодицы, живот.</div></td><td data-label="Детали">40 мин</td><td data-label="Цена" class="price">2600</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Корректирующий медовый массаж</div><div class="item-description">Бедра, ягодицы, живот.</div></td><td data-label="Детали">40 мин</td><td data-label="Цена" class="price">2500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Массаж спины и шеи</div></td><td data-label="Детали">40 мин</td><td data-label="Цена" class="price">1900</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Массаж ног</div></td><td data-label="Детали">40 мин</td><td data-label="Цена" class="price">1900</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Абонемент «Классический»</div></td><td data-label="Детали">5 сеансов</td><td data-label="Цена" class="price">11500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Абонемент «Спина и шея»</div></td><td data-label="Детали">5 сеансов</td><td data-label="Цена" class="price">8500</td></tr>
+
+            <tr class="group-header" id="spa-programs"><td colspan="3">СПА-Программы</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Обертывание «Шоколадный рай» / «Ламинария»</div><div class="item-description">В том числе пилинг.</div></td><td data-label="Детали">60 мин</td><td data-label="Цена" class="price">3300</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Программа «ТОНУС»</div><div class="item-description">Хаммам, душ виши, пилинг, массаж старвак.</div></td><td data-label="Детали">105 мин</td><td data-label="Цена" class="price">3900</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Программа «ДВОЙНОЙ УДАР»</div><div class="item-description">Сауна, массаж старвак, медовый массаж.</div></td><td data-label="Детали">90 мин</td><td data-label="Цена" class="price">4300</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Душ Виши</div></td><td data-label="Детали">20 мин</td><td data-label="Цена" class="price">500</td></tr>
+
+            <tr class="group-header" id="starvac"><td colspan="3">Аппаратные техники: вакуумно-роликовый массаж «Старвак»</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">На все тело для женщин</div></td><td data-label="Детали">50 мин</td><td data-label="Цена" class="price">2400</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Лицо (лифтинг)</div></td><td data-label="Детали">50 мин</td><td data-label="Цена" class="price">2300</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Ягодицы/ бедра / живот</div></td><td data-label="Детали">40 мин</td><td data-label="Цена" class="price">2200</td></tr>
+        </tbody>
+    </table>
+
+<a class="btn btn-border blue btn-price" target="_blank" onclick="FDPopup.open(149070,{mobileWidth:0,'hideCloseBtn':false,'host':'formdesigner.ru','overlay':{'background':'#000000','opacity':0.7}}); return false;" href="//formdesigner.ru/form/view/149070">Записаться</a>  
+
+
+    <div style="margin-top: 60px;">
+    <h2 id="menu-bar">Меню и Карта бара</h2></div>
+    <table class="price-table">
+        <thead>
+            <tr>
+                <th style="color: white;">Наименование и описание</th>
+                <th style="color: white;">Детали</th>
+                <th style="color: white;">Цена (руб.)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="group-header" id="fresh"><td colspan="3">Фреш</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Апельсиновый</div></td><td data-label="Детали">250 мл</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Грейпфрутовый</div></td><td data-label="Детали">250 мл</td><td data-label="Цена" class="price">350</td></tr>
+
+            <tr class="group-header" id="lemonade"><td colspan="3">Лимонад</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Клубничный бал</div><div class="item-description">Клубника, лимон, газ, вода.</div></td><td data-label="Детали">300 мл / 1000 мл</td><td data-label="Цена" class="price">250 / 600</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Тропический мохито</div><div class="item-description">Сок апельсин, сироп маракуйя, сироп мохито, газ, вода.</div></td><td data-label="Детали">300 мл / 1000 мл</td><td data-label="Цена" class="price">250 / 600</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Ягодный взрыв</div><div class="item-description">Сок вишня, лимон, клубника, газ, вода.</div></td><td data-label="Детали">300 мл / 1000 мл</td><td data-label="Цена" class="price">250 / 600</td></tr>
+
+            <tr class="group-header" id="milkshake"><td colspan="3">Милкшейк</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Классический</div></td><td data-label="Детали">350 мл</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Банановый</div></td><td data-label="Детали">350 мл</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Клубничный</div></td><td data-label="Детали">350 мл</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Черничный</div></td><td data-label="Детали">350 мл</td><td data-label="Цена" class="price">380</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Шоколад</div></td><td data-label="Детали">350 мл</td><td data-label="Цена" class="price">380</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Opeo</div></td><td data-label="Детали">350 мл</td><td data-label="Цена" class="price">400</td></tr>
+            
+            <tr class="group-header" id="smoothie"><td colspan="3">Смузи</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Манго-Груша</div><div class="item-description">Пюре манго, груша, сок апельсиновый.</div></td><td data-label="Детали">300 мл</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Клубнично-Банановый</div><div class="item-description">Клубника, банан, сок банановый.</div></td><td data-label="Детали">300 мл</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Ягодный микс</div><div class="item-description">Брусника, клюква, клубника, персиковый сок.</div></td><td data-label="Детали">300 мл</td><td data-label="Цена" class="price">350</td></tr>
+            
+            <tr class="group-header" id="drinks"><td colspan="3">Напитки</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Вода глубинная «Байкал»</div></td><td data-label="Детали">450 мл</td><td data-label="Цена" class="price">100</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Вода минеральная «Нарзан»</div></td><td data-label="Детали">500 мл</td><td data-label="Цена" class="price">150</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Сок в ассортименте</div></td><td data-label="Детали">250 мл / 1000 мл</td><td data-label="Цена" class="price">120 / 350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Квас</div></td><td data-label="Детали">500 мл / 1000 мл</td><td data-label="Цена" class="price">120 / 200</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Безалкогольное пиво</div></td><td data-label="Детали">330 мл</td><td data-label="Цена" class="price">250</td></tr>
+
+            <tr class="group-header" id="snacks"><td colspan="3">Закуски</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Сэндвич с ветчиной/курицей</div></td><td data-label="Детали">250 гр</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Овощные оладьи</div></td><td data-label="Детали">150 / 30 гр</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Драники со сметаной</div></td><td data-label="Детали">150 / 30 гр</td><td data-label="Цена" class="price">350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Венская вафля с ростбифом/креветкой</div></td><td data-label="Детали">150 гр</td><td data-label="Цена" class="price">380</td></tr>
+
+            <tr class="group-header" id="salads"><td colspan="3">Салаты</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Цезарь с курицей/с семгой</div></td><td data-label="Детали">150 гр</td><td data-label="Цена" class="price">370 / 550</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Груша с горгонзолой</div></td><td data-label="Детали">170 гр</td><td data-label="Цена" class="price">400</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Салат по-Испански</div></td><td data-label="Детали">170 гр</td><td data-label="Цена" class="price">480</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Греческий</div></td><td data-label="Детали">120 гр</td><td data-label="Цена" class="price">350</td></tr>
+
+            <tr class="group-header" id="hot-dishes"><td colspan="3">Горячее</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Мясо с овощами на рисе</div><div class="item-description">Курица или свинина.</div></td><td data-label="Детали">200 гр</td><td data-label="Цена" class="price">460 / 490</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Говяжья котлета с пюре</div></td><td data-label="Детали">230 гр</td><td data-label="Цена" class="price">550</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Курица на косточке</div></td><td data-label="Детали">170 гр</td><td data-label="Цена" class="price">500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Куриная грудка на кокосовом молоке</div></td><td data-label="Детали">170 гр</td><td data-label="Цена" class="price">450</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Паста карбонара</div></td><td data-label="Детали">250 гр</td><td data-label="Цена" class="price">500</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Паста песто</div></td><td data-label="Детали">240 гр</td><td data-label="Цена" class="price">450</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Картофель фри</div></td><td data-label="Детали">150 гр</td><td data-label="Цена" class="price">280</td></tr>
+
+            <tr class="group-header" id="bowls"><td colspan="3">Боулы</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Зеленый боул</div><div class="item-description">Авокадо, огурец, бобы, нут, дайкон, смесь семечек, микс салата, соус «песто» и ореховый соус.</div></td><td data-label="Детали">220 / 30 гр</td><td data-label="Цена" class="price">430</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Боул с курицей</div><div class="item-description">Копченая курица, авокадо, шампиньоны, брокколи, томаты черри, пармезан, рис и киноа с соусом «Дзадзыки».</div></td><td data-label="Детали">310 / 30 гр</td><td data-label="Цена" class="price">470</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Боул с креветками</div><div class="item-description">Креветки, авокадо, дайкон, салат «Коулслоу», томаты черри, рис и киноа с соусами «поке» и «песто».</div></td><td data-label="Детали">280 / 30 гр</td><td data-label="Цена" class="price">530</td></tr>
+            
+            <tr class="group-header" id="rolls"><td colspan="3">Роллы</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Филадельфия</div></td><td data-label="Детали">220 гр</td><td data-label="Цена" class="price">750</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Запеченый лосось</div></td><td data-label="Детали">220 гр</td><td data-label="Цена" class="price">570</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Евразия темпура</div></td><td data-label="Детали">230 гр</td><td data-label="Цена" class="price">550</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Калифорния с креветкой</div></td><td data-label="Детали">160 гр</td><td data-label="Цена" class="price">550</td></tr>
+
+            <tr class="group-header" id="desserts"><td colspan="3">Десерты</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Блины с фруктами</div></td><td data-label="Детали">160 гр</td><td data-label="Цена" class="price">250</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Сырники с вишней</div></td><td data-label="Детали">300 гр</td><td data-label="Цена" class="price">380</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Венская вафля с фруктами</div></td><td data-label="Детали">150 гр</td><td data-label="Цена" class="price">250</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Гранола с вишней</div></td><td data-label="Детали">100 гр</td><td data-label="Цена" class="price">200</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Чизкейк в ассортименте</div></td><td data-label="Детали">-</td><td data-label="Цена" class="price">200</td></tr>
+            
+            <tr class="group-header" id="coffee"><td colspan="3">Кофе</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Американо</div></td><td data-label="Детали">150 мл</td><td data-label="Цена" class="price">180</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Капучино</div></td><td data-label="Детали">180 мл</td><td data-label="Цена" class="price">250</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Бамбл кофе</div><div class="item-description">Апельсиновый / Вишнёвый.</div></td><td data-label="Детали">300 мл</td><td data-label="Цена" class="price">250</td></tr>
+
+            <tr class="group-header" id="author-tea"><td colspan="3">Авторский чай</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Облепиховый</div><div class="item-description">Чай зеленый, облепиха, мед.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Будь здоров</div><div class="item-description">Чай черный, клюква, медовая вода, чабрец.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Королевская сказка</div><div class="item-description">Чай черный, малиновое пюре, свежее яблоко, имбирь, мед, лимон.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Таежный</div><div class="item-description">Чай черный, лист смородины, василек, ягода можжевельника, пихта, мята.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Иммунный</div><div class="item-description">Чай зеленый, клюква, брусника, мята, мед.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Малиновый</div><div class="item-description">Чай черный, малина, лайм, мята, пюре малина.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Груша - Ваниль</div><div class="item-description">Зеленый чай, груша, сироп груша, специи, сироп ваниль.</div></td><td data-label="Детали">600 мл / 1000 мл</td><td data-label="Цена" class="price">350 / 545</td></tr>
+            
+            <tr class="group-header" id="tea-pot"><td colspan="3">Чай в чайнике</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Черный</div></td><td data-label="Детали">500 мл / 1000 мл</td><td data-label="Цена" class="price">200 / 350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Зеленый / Зеленый с жасмином</div></td><td data-label="Детали">500 мл / 1000 мл</td><td data-label="Цена" class="price">200 / 350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Молочный Улун</div></td><td data-label="Детали">500 мл / 1000 мл</td><td data-label="Цена" class="price">200 / 350</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Дополнение травы</div><div class="item-description">Саган-Дайля/Мята/Чабрец/Имбирь/Лимон.</div></td><td data-label="Детали">15 гр</td><td data-label="Цена" class="price">50</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Мед</div></td><td data-label="Детали">30 гр</td><td data-label="Цена" class="price">100</td></tr>
+            <tr><td data-label="Наименование"><div class="item-name">Молоко</div></td><td data-label="Детали">50 мл / 250 мл</td><td data-label="Цена" class="price">30 / 100</td></tr>
+        </tbody>
+
+    </table>
+
+    <a class="btn btn-border blue btn-price" target="_blank" onclick="FDPopup.open(149070,{mobileWidth:0,'hideCloseBtn':false,'host':'formdesigner.ru','overlay':{'background':'#000000','opacity':0.7}}); return false;" href="//formdesigner.ru/form/view/149070">Записаться</a>  ";s:13:"page_content2";N;s:17:"page_date_publish";s:19:"2025-10-07 14:55:36";s:14:"page_date_dead";s:19:"2008-01-01 00:00:00";s:18:"page_last_modified";s:19:"2025-10-07 14:55:36";s:11:"page_status";s:7:"publish";s:15:"page_menu_order";s:1:"0";s:9:"page_slug";s:10:"prajs-list";s:15:"page_view_count";s:4:"7496";s:11:"page_rating";s:1:"0";s:17:"page_rating_count";s:1:"0";s:13:"page_password";s:0:"";s:18:"page_comment_allow";s:1:"0";s:15:"page_ping_allow";s:1:"0";s:15:"page_feed_allow";s:1:"0";s:19:"page_min_user_level";s:1:"0";s:16:"page_allow_group";s:1:"0";s:9:"page_lang";s:0:"";s:8:"users_id";s:1:"1";s:11:"users_login";s:5:"admin";s:14:"users_password";s:32:"f90f7504fbbdf227c2c3bbde1edf166d";s:15:"users_levels_id";s:2:"10";s:15:"users_groups_id";s:1:"1";s:16:"users_first_name";s:0:"";s:15:"users_last_name";s:0:"";s:9:"users_nik";s:5:"admin";s:20:"users_count_comments";s:1:"0";s:9:"users_icq";s:0:"";s:11:"users_email";s:18:"sibweb38@gmail.com";s:9:"users_url";s:0:"";s:9:"users_msn";s:0:"";s:11:"users_jaber";s:0:"";s:11:"users_skype";s:0:"";s:18:"users_date_registr";s:19:"2025-10-07 17:37:30";s:16:"users_date_birth";s:19:"1970-01-01 00:00:00";s:16:"users_last_visit";s:19:"2026-01-22 11:36:56";s:16:"users_avatar_url";s:0:"";s:17:"users_description";s:0:"";s:17:"users_ip_register";s:9:"127.0.0.1";s:17:"users_show_smiles";s:1:"1";s:21:"users_show_wis_editor";s:1:"1";s:15:"users_time_zone";s:4:"7200";s:14:"users_language";s:2:"ru";s:11:"users_skins";s:0:"";s:12:"users_notify";s:1:"0";s:16:"users_admin_note";s:0:"";s:21:"users_activate_string";s:0:"";s:18:"users_activate_key";s:0:"";s:11:"users_rules";N;s:14:"page_type_name";s:6:"static";s:14:"page_type_desc";s:37:"Постоянные страницы";s:9:"page_meta";a:6:{s:5:"title";s:107:"Прайс на услуги СПА "МЕСТО ПОД СОЛНЦЕМ" - SPA салон в Иркутске";s:11:"description";s:252:"Прайс-лист и стоимость услуг ✔ "МЕСТО ПОД СОЛНЦЕМ". ☑️ Семейный салон СПА в Иркутске - прейскурант цен на платные услуги на spa38.ru. 8 (395) 249-98-99";s:15:"info-top-custom";s:11:"no-info.php";s:14:"parser_content";s:4:"none";s:17:"page_css_profiles";s:4:"none";s:21:"show_page_other_pages";s:1:"0";}}}";

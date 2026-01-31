@@ -1,0 +1,163 @@
+1769783067TS--->s:8101:"_serialize_a:2:{s:16:"prajs-list-menju";s:2:"10";i:10;a:57:{s:7:"page_id";s:2:"10";s:12:"page_type_id";s:1:"2";s:14:"page_id_parent";s:1:"0";s:13:"page_id_autor";s:1:"1";s:10:"page_title";s:35:"Прайс на меню кухни";s:12:"page_content";s:5551:"<div class="col-xs-12 text-center" style="background: white;">
+        <h1 class="uppercase dosis paddtop1">Прайс на меню кухни</h1>
+        <div class="title-line-5"><img src="assets/images/364.png" alt=""></div>
+</div>
+
+
+
+<div class="bg-menu" style="width: 100%;">
+
+
+
+<div class="mar40-t">
+<h2>ЗАКУСКИ</h2> 
+</div>
+
+<div class="table-container">
+<table class="simple-little-table wow fadeIn">
+    <tr>
+        <th>Наименование блюда </th>
+        <th>Вес</th>
+        <th>Цена, руб.</th>
+    </tr>           
+            
+<tr><td>СЭНДВИЧ с ВЕТЧИНОЙ/ КУРИЦЕЙ</td>    <td>250  гр.</td>   <td>350</td></tr>   
+<tr><td>ОВОЩНЫЕ ОЛАДЬИ </td> <td>150, 30  гр.</td>   <td>350</td></tr>   
+<tr><td>ДРАНИКИ со СМЕТАНОЙ</td> <td>150, 30 гр.</td>    <td>300</td></tr>   
+<tr><td>ВЕНСКАЯ ВАФЛЯ с РОСТБИФОМ/ КРЕВЕТКОЙ</td>     <td>150 гр.</td>    <td>350</td></tr> 
+
+   
+</table>
+</div>
+
+
+
+
+<div class="mar40-t">
+<h2>САЛАТЫ</h2>  
+</div>
+
+<div class="table-container">
+<table class="simple-little-table wow fadeIn">
+    <tr>
+        <th>Наименование блюда </th>
+        <th></th>
+        <th>Цена, руб.</th>
+    </tr>   
+
+<tr><td>«ЦЕЗАРЬ» С КУРИЦЕЙ/ СЁМГОЙ</td>   <td>150 гр.</td>    <td>370/550</td></tr>   
+<tr><td>ГРУША С ГОРГОНЗОЛОЙ</td>    <td>170 гр.</td>    <td>400 </td></tr>
+<tr><td>САЛАТ ПО-ИСПАНСКИ</td>   <td>170 гр.</td>    <td>480 </td></tr>
+
+        
+</table>
+</div>
+
+
+
+
+
+<div class="mar40-t">
+<h2>ГОРЯЧЕЕ</h2>  
+</div>
+
+<div class="table-container">
+<table class="simple-little-table wow fadeIn">
+    <tr>
+        <th>Наименование блюда </th>
+        <th></th>
+        <th>Цена, руб.</th>
+    </tr>   
+
+<tr><td>ГОВЯЖЬЯ КОТЛЕТА С ПЮРЕ</td>   <td>230 гр.</td>               <td>550</td></tr>   
+<tr><td>КУРИЦА НА КОСТОЧКЕ</td>    <td>170 гр.</td>                  <td>500</td></tr>   
+<tr><td>КУРИНАЯ ГРУДКА С КОКОСОВОМ МОЛОКЕ</td>    <td>170 гр</td>    <td>450</td></tr>
+<tr><td>ПАСТА КАРБОНАРА</td>   <td>250 гр.</td>                      <td>450</td></tr>   
+<tr><td>ПАСТА ПЕСТО</td>   <td>240 гр.</td>                          <td>450</td></tr> 
+        
+</table>
+</div>
+
+    
+
+
+<div class="mar40-t">
+<h2>БОУЛЫ</h2>  
+</div>
+
+<div class="table-container">
+<table class="simple-little-table wow fadeIn">
+    <tr>
+        <th>Наименование блюда </th>
+        <th>Вес</th>
+        <th>Цена, руб.</th>
+    </tr>   
+
+<tr><td>ЗЕЛЁНЫЙ БОУЛ, Авокадо, огурец, бобы, нут, дайкон, смесь семечек, микс салата, соус «Песта» и ореховый соус.</td> <td>220, 30 гр.</td>                          <td>430 </td></tr>             
+<tr><td>БОУЛ С КУРИЦЕЙ, Копчёная курица, авокадо, шампиньоны, брокколи, томаты черри, пармезан, рис и киноа с соусом «Дзадзыки».</td>           <td>310, 30 гр.</td>   <td>470 </td></tr>             
+<tr><td>БОУЛ С КРЕВЕТКАМИ, Креветки, авокадо, дайкон, салат «Коулслоу», томаты черри, рис и киноа с соусами «Поке» и «Песто».</td>              <td>280, 30 гр.</td>   <td>530 </td></tr>     
+  
+</table>
+</div>
+
+
+
+
+
+<div class="mar40-t">
+<h2>ДЕСЕРТЫ</h2>  
+</div>
+
+<div class="table-container">
+<table class="simple-little-table wow fadeIn">
+    <tr>
+        <th>Наименование блюда </th>
+        <th></th>
+        <th>Цена, руб.</th>
+    </tr>   
+
+<tr><td>БЛИНЫ С ФРУКТАМИ</td>             <td>160 гр.</td>             <td>250</td></tr>   
+<tr><td>СЫРНИКИ С ВИШНЕЙ</td>             <td>300 гр.</td>             <td>380</td></tr>
+<tr><td>ВЕНСКАЯ ВАФЛЯ С ФРУКТАМИ</td>     <td>150 гр.</td>             <td>250</td></tr>   
+<tr><td>ГРАНОЛА С ВИШНЕЙ</td>             <td>100 гр.</td>             <td>200</td></tr>
+<tr><td>КРУАССАН</td>                      <td>40 гр.</td>             <td>200</td></tr>   
+
+        
+</table>
+</div>
+
+
+<ul class="mar40-t">
+    <li><a href="/karta-bara">ПРАЙС ЛИСТ - Напитки</a></li>
+    <li><a href="/prajs-list">ПРАЙС ЛИСТ - УСЛУГИ</a></li>
+</ul>
+
+
+
+<!-- 
+<div class="mar40-t">
+<h2>Записаться в СПА</h2>   
+</div>
+
+
+
+<div class=" wow fadeIn">
+<div id="form_148688_1"></div>
+<script>
+   (function (d, w, c) {
+       (w[c] = w[c] || []).push({formId:148688,host:"formdesigner.ru",formHeight:382, el: "form_148688_1",center: 1,scroll: 0});
+       var s = d.createElement("script"), g = "getElementsByTagName";
+       s.type = "text/javascript"; s.charset="UTF-8"; s.async = true;
+       s.src = (d.location.protocol == "https:" ? "https:" : "http:")+"//formdesigner.ru/js/iform.js?v=0.0.2";
+       var h=d[g]("head")[0] || d[g]("body")[0];
+       h.appendChild(s);
+   })(document, window, "fdforms");
+</script>    
+</div>
+ -->
+
+
+<a href="/prajs-list" class="btn btn-border blue">Прайс на услуги</a>
+
+
+</div>";s:13:"page_content2";N;s:17:"page_date_publish";s:19:"2025-10-07 14:52:21";s:14:"page_date_dead";s:19:"2008-01-01 00:00:00";s:18:"page_last_modified";s:19:"2025-10-07 14:52:21";s:11:"page_status";s:7:"publish";s:15:"page_menu_order";s:1:"0";s:9:"page_slug";s:16:"prajs-list-menju";s:15:"page_view_count";s:3:"273";s:11:"page_rating";s:1:"0";s:17:"page_rating_count";s:1:"0";s:13:"page_password";s:0:"";s:18:"page_comment_allow";s:1:"0";s:15:"page_ping_allow";s:1:"0";s:15:"page_feed_allow";s:1:"0";s:19:"page_min_user_level";s:1:"0";s:16:"page_allow_group";s:1:"0";s:9:"page_lang";s:0:"";s:8:"users_id";s:1:"1";s:11:"users_login";s:5:"admin";s:14:"users_password";s:32:"f90f7504fbbdf227c2c3bbde1edf166d";s:15:"users_levels_id";s:2:"10";s:15:"users_groups_id";s:1:"1";s:16:"users_first_name";s:0:"";s:15:"users_last_name";s:0:"";s:9:"users_nik";s:5:"admin";s:20:"users_count_comments";s:1:"0";s:9:"users_icq";s:0:"";s:11:"users_email";s:18:"sibweb38@gmail.com";s:9:"users_url";s:0:"";s:9:"users_msn";s:0:"";s:11:"users_jaber";s:0:"";s:11:"users_skype";s:0:"";s:18:"users_date_registr";s:19:"2025-10-07 17:37:30";s:16:"users_date_birth";s:19:"1970-01-01 00:00:00";s:16:"users_last_visit";s:19:"2026-01-22 11:36:56";s:16:"users_avatar_url";s:0:"";s:17:"users_description";s:0:"";s:17:"users_ip_register";s:9:"127.0.0.1";s:17:"users_show_smiles";s:1:"1";s:21:"users_show_wis_editor";s:1:"1";s:15:"users_time_zone";s:4:"7200";s:14:"users_language";s:2:"ru";s:11:"users_skins";s:0:"";s:12:"users_notify";s:1:"0";s:16:"users_admin_note";s:0:"";s:21:"users_activate_string";s:0:"";s:18:"users_activate_key";s:0:"";s:11:"users_rules";N;s:14:"page_type_name";s:6:"static";s:14:"page_type_desc";s:37:"Постоянные страницы";s:9:"page_meta";a:6:{s:5:"title";s:104:"Прайс лист на меню блюд СПА "МЕСТО ПОД СОЛНЦЕМ" в Иркутске";s:11:"description";s:235:"Прайс-лист и стоимость блюд ✔ "МЕСТО ПОД СОЛНЦЕМ". ☑️ Семейный салон СПА в Иркутске - прейскурант цен на меню блюд spa38.ru. 8 (395) 249-98-99";s:15:"info-top-custom";s:11:"no-info.php";s:14:"parser_content";s:4:"none";s:17:"page_css_profiles";s:4:"none";s:21:"show_page_other_pages";s:1:"1";}}}";

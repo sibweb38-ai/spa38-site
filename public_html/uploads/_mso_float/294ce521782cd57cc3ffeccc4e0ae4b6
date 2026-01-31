@@ -1,0 +1,1248 @@
+a:7:{i:0;a:3:{s:4:"name";s:8:"body_end";s:4:"type";s:4:"html";s:4:"text";s:3892:"<div class="clearfix"></div>
+<a href="#" class="scrollup yellow-2"></a>
+
+<script src="assets/js/universal/jquery.js"></script> 
+<script src="assets/js/bootstrap/bootstrap.min.js"></script> 
+<script src="assets/js/masterslider/jquery.easing.min.js"></script> 
+
+<link rel="stylesheet" type="text/css" href="assets/css/animate.css">
+<script>
+$(function(){
+   // Add click-event listener
+   $(".menu-main .navbar-nav li a").on("click",function(){
+      // Remove the current class from all a tags
+      $(".menu-main .navbar-nav li a").removeClass("current");
+      // Add the current class to the clicked a
+      $(this).addClass("current");
+   });
+   
+});
+</script> 
+
+
+<script src="assets/js/mainmenu/customeUI.js"></script> 
+<script src="assets/js/scrolltotop/totop.js"></script>
+<script src="assets/js/pagescroll/animatescroll.js"></script>
+<script src="assets/js/mainmenu/jquery.sticky.js"></script> 
+<script src="assets/js/scripts/functions.js"></script>
+<script src="https://formdesigner.ru/js/widgets/popup.js?v=0.0.2"></script>
+
+<!-- Плавное перемещение к якорю -->
+<script>
+var $page = $('html, body');
+$('a[href*="#price"]').click(function() {
+    $page.animate({
+        scrollTop: $($.attr(this, 'href')).offset().top
+    }, 400);
+    return false;
+});
+</script>
+
+<!-- Yandex.Metrika counter --> 
+<script> (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)}; m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)}) (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym"); ym(72135748, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true }); </script> <noscript><div><img src="https://mc.yandex.ru/watch/72135748" style="position:absolute; left:-9999px;" alt="Yandex"></div></noscript> 
+<!-- /Yandex.Metrika counter -->
+
+
+<!-- Баннер всплывающий -->
+<!-- <script>
+   
+    function shouldShowPopup() {
+        const lastShown = localStorage.getItem("popupLastShown");
+        if (!lastShown) return true;
+        
+        const lastDate = new Date(lastShown);
+        const now = new Date();
+        const diffHours = (now - lastDate) / (1000 * 60 * 60);
+        
+        return diffHours >= 24; // Показывать раз в 24 часа
+    }
+
+   
+    function showPopup() {
+        document.body.classList.add("modal-blurred");
+        document.getElementById("overlay").style.display = "flex";
+        localStorage.setItem("popupLastShown", new Date().toISOString());
+    }
+
+
+    function closePopup() {
+        document.body.classList.remove("modal-blurred");
+        document.getElementById("overlay").style.display = "none";
+    }
+
+   
+    window.addEventListener("DOMContentLoaded", () => {
+        if (shouldShowPopup()) {
+            setTimeout(showPopup, 1000); 
+        }
+    });
+</script> -->
+<!-- Баннер всплывающий -->
+
+
+
+
+<!-- Создание галереи слайд-шоу-->
+<script>
+var slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("demo");
+  var captionText = document.getElementById("caption");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  captionText.innerHTML = dots[slideIndex-1].alt;
+}
+</script>
+
+<script src="https://res.smartwidgets.ru/app.js" defer></script>
+
+
+
+
+
+";}i:1;a:3:{s:4:"name";s:6:"footer";s:4:"type";s:3:"php";s:4:"text";s:6326:"<footer>
+<section class="section-fulldark sec-padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 clearfix">
+          <h5 class="uppercase footer-title less-mar3 michroma font-weight-3">Информация</h5>
+          <div class="clearfix"></div>
+          <div class="footer-title-bottomstrip"></div>
+          <ul class="usefull-links no-border">
+            <li><a href="/kontakty"><i class="fa fa-angle-right"></i> Наши контакты</a></li>
+            <li><a href="/about"><i class="fa fa-angle-right"></i> О нас</a></li>
+            <li><a href="/sertifikat"><i class="fa fa-angle-right"></i> Сертификаты</a></li>
+            <li> <a href="/foto"><i class="fa fa-angle-right"></i> Фото галерея салона</a></li>
+<li> <a href="/faq"><i class="fa fa-angle-right"></i> Ответы на частые вопросы</a></li>
+
+
+
+          </ul>
+
+<!-- <a style="margin-top: 16px; display: inline-block;" href="https://www.instagram.com/spa.irkutsk/?hl=ru" target="_blank"><img width="190" src="assets/images/spa-insta.png" alt="instagram">
+</a> -->  
+
+
+<a style="margin-top: 16px; display: inline-block;" href="https://vk.com/spai.rkutsk" target="_blank"><img width="70" src="assets/images/vk.png" alt="vk">
+
+<!-- <a style="margin-top: 16px; display: inline-block;" href="https://www.instagram.com/spa.irkutsk/?hl=ru" target="_blank" rel="nofolow noindex"><img style=" margin-left: 18px;" width="70" src="assets/images/free-icon.png" alt="icon"> -->
+
+</a>
+
+        </div>
+        
+
+        
+        <div class="col-md-3 clearfix">
+          <h5 class="uppercase footer-title less-mar3 michroma font-weight-3">Меню услуг</h5>
+          <div class="clearfix"></div>
+          <div class="footer-title-bottomstrip"></div>
+          <ul class="usefull-links no-border">
+            <li> <a href="/bannye-ceremonii" class="dropdown-toggle"><i class="fa fa-angle-right"></i> Банные церемонии</a></li>
+            <li><a href="/prajs-list#block3"><i class="fa fa-angle-right"></i> Услуги для тела</a></li>
+            <li><a href="/prajs-list#block1"><i class="fa fa-angle-right"></i> Аренда</a></li>
+            <li><a href="/prajs-list"><i class="fa fa-angle-right"></i> Вход в релакс зону</a></li>
+ <li><a href="/anticelljulitnyj-massazh#medovii-massaje"><i class="fa fa-angle-right"></i> Медовый массаж</a></li>
+<li><a href="/anticelljulitnyj-massazh"><i class="fa fa-angle-right"></i> Антицеллюлитный массаж</a></li>
+<li><a href="/massazh-starvac"><i class="fa fa-angle-right"></i> Массаж Starvac</a></li>
+<!-- <li><a href="/akcii" title="Акции СПА"><i class="fa fa-angle-right"></i> Акции СПА</a></li> -->
+
+          </ul>
+        </div>
+
+
+
+        <div class="col-md-3 clearfix">
+          <h5 class="uppercase footer-title less-mar3 michroma font-weight-3">Наши контакты</h5>
+          <div class="clearfix"></div>
+          <div class="footer-title-bottomstrip"></div>
+          <ul class="usefull-links no-border">
+            <li><a href="/kontakty" title="Подробнее"><i class="fa fa-angle-right"></i> г. Иркутск</a></li>
+            <li><a href="/kontakty" title="Подробнее"><i class="fa fa-angle-right"></i> Байкальская ул., 253/1</a></li>
+            <li><a href="tel:+79242934899"><i class="fa fa-angle-right"></i> +7 924 293 48 99</a></li>
+<li><a href="mailto:spa.irkutsk@mail.ru"><i class="fa fa-angle-right"></i> spa.irkutsk@mail.ru</a></li>
+<li><a href="/politika-obrabotki-personalnyh-dannyh" title="Политика конфиденциальности"><i class="fa fa-angle-right"></i> Политика конфиденциальности</a></li>
+
+
+          </ul>
+        </div>
+
+<div class="col-md-3 clearfix">
+          <h5 class="uppercase footer-title less-mar3 michroma font-weight-3">Прайс</h5>
+          <div class="clearfix"></div>
+          <div class="footer-title-bottomstrip"></div>
+          <ul class="usefull-links no-border">
+
+
+<li><a href="/prajs-list" target="_blank"><i class="fa fa-angle-right"></i> Прайс лист на услуги</a></li>
+<li><a href="/prajs-list#snacks" target="_blank"><i class="fa fa-angle-right"></i> Прайс лист на меню</a></li>  
+<li><a href="/karta-bara#fresh" target="_blank"><i class="fa fa-angle-right"></i> Карта бара</a></li>          
+<li><a href="/assets/Price-SPA38.pdf" target="_blank"><i class="fa fa-angle-right"></i> Скачать прайс на услуги</a></li>
+<li><a href="/assets/menu.pdf" target="_blank"><i class="fa fa-angle-right"></i> Скачать прайс на меню</a></li>
+
+
+          </ul>
+
+    <div>
+<!--LiveInternet counter--><a href="https://www.liveinternet.ru/click" target="_blank"><img id="licnt365B" width="88" height="120" style="border:0" 
+title="LiveInternet: показано количество просмотров и посетителей" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7" alt="liveinternet"></a><script>(function(d,s){d.getElementById("licnt365B").src="https://counter.yadro.ru/hit?t27.17;r"+escape(d.referrer)+
+((typeof(s)=="undefined")?"":";s"+s.width+"*"+s.height+"*"+
+(s.colorDepth?s.colorDepth:s.pixelDepth))+";u"+escape(d.URL)+
+";h"+escape(d.title.substring(0,150))+";"+Math.random()})
+(document,screen)</script><!--/LiveInternet-->      
+    </div>            
+        </div>
+
+
+ <div class="col-md-12 clearfix">
+ <a href="/kak-podgotovitsja-k-oseni">Как подготовиться к осени c СПА</a>
+ </div>       
+
+  
+
+
+
+
+        
+      </div>
+    </div>
+  </section>
+  
+  <div class="clearfix"></div>
+  
+  <div class="section-copyrights sec-moreless-padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12"> <span>Copyright © <?php echo date('Y'); ?> СПА салон <a href="/">"МЕСТО ПОД СОЛНЦЕМ"</a> | Все права защищены.</span></div>
+        <div class="col-md-12"><a rel="nofollow" style="font-size: 15px; color: yellow; font-weight: normal;" href="https://hohlov-studio.ru/" target="_blank">Разработка/SEO</a></div>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+
+";}i:2;a:3:{s:4:"name";s:4:"head";s:4:"type";s:4:"html";s:4:"text";s:954:"<!--[if lt IE 9]>
+<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+<meta name="yandex-verification" content="47b56599da2a1f64" >
+<meta name="google-site-verification" content="CAxDdQuRgApFed9qVl1XSW8oEYhFtWCzPuEyi38S5tU" >
+<link rel="stylesheet" media="screen" href="assets/js/bootstrap/bootstrap.min.css" type="text/css" >
+<link rel="stylesheet" href="assets/js/mainmenu/menu.css" type="text/css" >
+<link rel="stylesheet" href="assets/css/default.css" type="text/css" >
+<link rel="stylesheet" href="assets/css/layouts.css" type="text/css" >
+<link rel="stylesheet" href="assets/css/font-awesome/css/font-awesome.min.css">
+<link rel="stylesheet" media="screen" href="assets/css/responsive-leyouts.css" type="text/css" >
+
+<script src="assets/js/wow.min.js"></script>
+<script>
+    new WOW().init();
+</script>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;500&display=swap');
+</style>
+
+";}i:3;a:3:{s:4:"name";s:4:"menu";s:4:"type";s:4:"html";s:4:"text";s:2940:"<div id="header8">
+    <div class="container">
+      <div class="menu-bg"><div class="navbar brown navbar-default yamm">
+        
+        <div class="navbar-header">
+          <button type="button" data-toggle="collapse" data-target="#navbar-collapse-grid" class="navbar-toggle"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+          <a href="/" class="navbar-brand left-padding"><img src="/assets/images/logo.png" alt="логотип СПА"></a> 
+<a href="/"><span class="title-logo"><span class="hide-phone">СПА </span>МЕСТО ПОД СОЛНЦЕМ</span></a>
+      </div>
+          
+        <div id="navbar-collapse-grid" class="navbar-collapse collapse pull-right">
+          <ul class="nav brown navbar-nav">
+            <li> <a href="/" class="dropdown-toggle active">Главная</a></li>
+
+            <li class="dropdown"> <a href="#" class="dropdown-toggle active">Услуги</a>
+              <ul class="dropdown-menu five" role="menu">
+                <li> <a href="/bannye-ceremonii" class="dropdown-toggle"> Банные церемонии</a></li>
+                <li> <a href="/prajs-list#block3" class="dropdown-toggle">Услуги для тела</a></li>
+                <li> <a href="/prajs-list#block3" class="dropdown-toggle">Релакс зона</a></li>
+                <li> <a href="/prajs-list#block1" class="dropdown-toggle">Аренда</a></li>              
+                <li> <a href="/anticelljulitnyj-massazh" class="dropdown-toggle">Антицеллюлитный массаж</a></li>
+                <li> <a href="/anticelljulitnyj-massazh#medovii-massaje" class="dropdown-toggle">Медовый массаж</a></li>
+                <li> <a href="/massazh-starvac" class="dropdown-toggle"> Массаж Starvac</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown"> <a href="/prajs-list" class="dropdown-toggle active">Прайс</a>
+<!--               <ul class="dropdown-menu five" role="menu">
+                <li> <a href="/prajs-list" class="dropdown-toggle">Прайс на услуги</a></li>
+
+              </ul> -->
+            </li>
+
+            <li class="dropdown"> <a href="/about" class="dropdown-toggle active">О нас</a>
+              <ul class="dropdown-menu five" role="menu">
+                <li> <a href="/foto" class="dropdown-toggle">Фотогалерея</a></li>
+                <li> <a href="/akcii" class="dropdown-toggle">Акции</a></li>
+                <li> <a href="/faq" class="dropdown-toggle">Ответы на частые вопросы</a></li>
+              </ul>
+            </li>
+            <li> <a href="/sertifikat" class="dropdown-toggle">Cертификаты</a></li>
+            <li> <a href="/kontakty" class="dropdown-toggle">Контакты</a></li>
+
+          </ul>
+        </div>
+
+        
+      </div></div>
+    </div>
+  </div>
+  <!--end menu-->";}i:4;a:3:{s:4:"name";s:3:"pop";s:4:"type";s:4:"html";s:4:"text";s:1278:"<!-- Модальное окно -->
+<!-- <div id="overlay" onclick="closePopup()">
+    <div class="popup" onclick="event.stopPropagation()">
+        <h2>Важная информация о работе нашего СПА!</h2>
+        <p>С 1 июля мы начали проводить ремонтные работы и не принимаем гостей.</p>
+        
+        <h2>Но есть и хорошие новости!</h2>
+        <p>Вы сможете приобретать <a href="/sertifikat">подарочные сертификаты</a> для своих близких, чтобы они первыми могли посетить наш улучшенный и обновлённый спа-комплекс!</p>
+        
+        <p>Для этого: <br> 
+           <a style="text-decoration: underline;" href="/sertifikat"><b>заполните форму на сайте</b></a> <br> 
+           или позвоните по телефону: <a href="tel:+73952499899">8 (3952) 49-98-99</a>
+        </p>
+        
+        <p>Желаем вам прекрасного лета! Ждем вас в сентябре!</p>
+        
+        <button class="close-btn" title="Закрыть" onclick="closePopup()"></button>
+    </div>
+</div> -->";}i:5;a:3:{s:4:"name";s:63:"Лучшие программы по уходу за телом";s:4:"type";s:4:"html";s:4:"text";s:4049:"<!-- Другие программы по уходу за телом -->
+<section class="section-side-image clearfix screenshort-area">
+<div class="shape-1 hide-tablet-phone"><img class="wow fadeInDown" src="assets/images/shape/08.png" alt=""></div>
+<div class="shape-2 hide-tablet-phone"><img class="wow fadeInDown" src="assets/images/shape/09.png" alt=""></div>
+
+    <div class="container">
+
+
+      <div class="row wedding-bridesmaids">
+        <div class="col-md-12 col-sm-12 text-inner clearfix align-center">
+          <div class="text-box">  
+            <div class="col-xs-12 nopadding text-center">
+        <h3 class="uppercase dosis paddtop1">Лучшие программы по уходу за телом</h3>
+        <div class="title-line-5 align-center"><img src="assets/images/364.png" alt="Другие программы"></div>
+      </div>
+      <div class="clearfix"></div>
+      
+      <div class="col-md-4 text-center bmargin">
+      <div class="iconbox-dxlarge round center overflow-hidden wow zoomIn img-responsive"><img class="img-shadow1" src="assets/images/block-uslugi/01.jpg" alt="Классическое парение"></div>
+      <br>
+      <h4 class="dosis uppercase">Классическое парение</h4>
+      <p>20 мин - 2500 руб.</p>
+      <div class="small-line"></div>
+   
+    
+      </div>
+      <!--end item-->
+      
+      <div class="col-md-4 text-center bmargin">
+      <div class="iconbox-dxlarge round center overflow-hidden wow zoomIn img-responsive"><img class="img-shadow1" src="assets/images/block-uslugi/02.jpg" alt="Мыльный массаж" ></div>
+      <br>
+      <h4 class="dosis uppercase">Мыльный массаж с рукавичкой Кессе</h4>
+      <p>30 мин - 2800 руб.</p>
+      <div class="small-line"></div>
+
+   
+      </div>
+      <!--end item-->
+      
+      <div class="col-md-4 text-center bmargin">
+      <div class="iconbox-dxlarge round center overflow-hidden wow zoomIn img-responsive"><img class="img-shadow1" src="assets/images/block-uslugi/03.jpg" alt="Скрабирование" ></div>
+      <br>
+      <h4 class="dosis uppercase">Скрабирование</h4>
+      <p>20 мин - 1800 руб.</p>
+      <div class="small-line"></div>
+
+   
+      </div>
+
+  <div class=" clearfix"></div>
+
+
+<div class="mar40-t">
+  
+      <div class="col-md-4 text-center bmargin">
+      <div class="iconbox-dxlarge round center overflow-hidden wow zoomIn img-responsive"><img class="img-shadow1" src="assets/images/block-uslugi/04.jpg" alt="Пилинг" ></div>
+      <br>
+      <h4 class="dosis uppercase">Пилинг тела</h4>
+      <p>20 мин - 1800 руб.</p>
+      <div class="small-line"></div>
+    
+      </div>
+      <!--end item-->
+      
+      
+      <div class="col-md-4 text-center bmargin">
+      <div class="iconbox-dxlarge round center overflow-hidden wow zoomIn img-responsive"><img class="img-shadow1" src="assets/images/block-uslugi/06.jpg" alt="Классический массаж"></div>
+      <br>
+      <h4 class="dosis uppercase">Классический массаж</h4>
+      <p>50 мин - 2500 руб.</p>
+      <div class="small-line"></div>
+   
+   
+      </div>
+
+
+
+     <div class="col-md-4 text-center bmargin">
+      <div class="iconbox-dxlarge round center overflow-hidden wow zoomIn"><a href="/massazh-starvac"> <img class="img-shadow1 img-responsive" src="assets/images/block-uslugi/starvak-massaje-icon.jpg" alt="Старвак" title="Старвак"></a></div>
+      <br>
+      <h4 class="dosis uppercase">Массаж тела</h4>
+      <p>90 мин - 3800 руб.</p>
+      <div class="small-line"></div>
+   
+    
+      </div>
+
+<div class="col-md-12 text-center bmargin mar40-t">
+      <a href="/prajs-list" class="btn btn-border blue">Все услуги СПА центра</a>
+    </div>
+
+</div>
+            </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!--end section-->
+  <div class=" clearfix"></div>
+<!-- Другие программы по уходу за телом -->
+  ";}i:6;a:3:{s:4:"name";s:22:"Фотогалерея";s:4:"type";s:4:"html";s:4:"text";s:33620:"<!-- Уникальная фотогалерея для MaxSite CMS -->
+<div class="mspa-gallery-container">
+    <!-- Заголовок -->
+    <div class="mspa-gallery-header">
+        <h1 class="mspa-gallery-title">Фото Галерея</h1>
+        <div class="mspa-gallery-line"></div>
+    </div>
+
+    <!-- Галерея -->
+    <div class="mspa-gallery-grid" id="mspaGalleryGrid">
+        <!-- Фото будут добавлены через JavaScript -->
+    </div>
+
+    <!-- Форма записи -->
+    <div class="mspa-booking-section">
+
+    </div>
+</div>
+
+<!-- Модальное окно для просмотра фото -->
+<div id="mspaImageModal" class="mspa-modal">
+    <div class="mspa-modal-content">
+        <span class="mspa-close" onclick="mspaCloseModal()">&times;</span>
+        <button class="mspa-nav-btn mspa-prev" onclick="mspaChangeImage(-1)">&#10094;</button>
+        <button class="mspa-nav-btn mspa-next" onclick="mspaChangeImage(1)">&#10095;</button>
+        <img id="mspaModalImage" class="mspa-modal-image" src="" alt="">
+        <div class="mspa-image-counter" id="mspaImageCounter"></div>
+    </div>
+</div>
+
+<style>
+/* Уникальные стили для MSPA галереи */
+.mspa-gallery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: inherit;
+}
+
+.mspa-gallery-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.mspa-gallery-title {
+    font-size: 3rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.mspa-gallery-line {
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff6b6b, #feca57);
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+.mspa-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.mspa-gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    aspect-ratio: 1;
+    background: #fff;
+}
+
+.mspa-gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.mspa-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.mspa-gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.mspa-gallery-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255,107,107,0.8), rgba(254,202,87,0.8));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.mspa-gallery-item:hover::before {
+    opacity: 1;
+}
+
+.mspa-gallery-item::after {
+    content: '🔍';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    font-size: 2rem;
+    color: white;
+    background: rgba(0,0,0,0.6);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    z-index: 2;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mspa-gallery-item:hover::after {
+    transform: translate(-50%, -50%) scale(1);
+    animation: mspaPulse 1.5s ease-in-out infinite;
+}
+
+/* Анимация пульсации для иконки */
+@keyframes mspaPulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+}
+
+/* Модальное окно */
+.mspa-modal {
+    display: none;
+    position: fixed;
+    z-index: 999999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.95);
+    backdrop-filter: blur(10px);
+    cursor: pointer; /* Показываем что можно кликнуть */
+    /* Убираем pointer-events с дочерних элементов чтобы клик по фону работал */
+}
+
+/* Подсказка для закрытия */
+.mspa-modal::before {
+    content: 'Кликните по фону для закрытия';
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba(255,255,255,0.7);
+    font-size: 14px;
+    background: rgba(0,0,0,0.5);
+    padding: 8px 16px;
+    border-radius: 20px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.mspa-modal:hover::before {
+    opacity: 1;
+}
+
+.mspa-modal-content {
+    position: relative;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    pointer-events: none; /* Позволяет кликам проходить через контент к фону */
+}
+
+.mspa-modal-image {
+    max-width: 98vw; /* Увеличиваем размер для лучшего просмотра */
+    max-height: 95vh; /* Увеличиваем размер для лучшего просмотра */
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 25px 80px rgba(0,0,0,0.7);
+    transition: opacity 0.2s ease; /* Ускоряем переход */
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.mspa-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    z-index: 1000000;
+    pointer-events: auto; /* Возвращаем события для кнопки закрытия */
+}
+
+.mspa-close:hover {
+    color: #ff6b6b;
+}
+
+.mspa-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.1);
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    z-index: 1000000;
+    /* ИЗМЕНЕНО: Сделаны идеально круглыми */
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto; /* Возвращаем события для кнопок навигации */
+}
+
+.mspa-nav-btn:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.mspa-prev {
+    left: 20px;
+}
+
+.mspa-next {
+    right: 20px;
+}
+
+.mspa-image-counter {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 16px;
+    background: rgba(0,0,0,0.5);
+    padding: 8px 16px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    pointer-events: auto; /* Возвращаем события для счетчика */
+}
+
+/* Форма записи */
+.mspa-booking-section {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.mspa-booking-section h2 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .mspa-gallery-title {
+        font-size: 2rem;
+    }
+    
+    .mspa-gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+    }
+    
+    .mspa-nav-btn {
+        /* ИЗМЕНЕНО: Скорректирован размер для мобильных */
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+    
+    .mspa-prev {
+        left: 10px;
+    }
+    
+    .mspa-next {
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mspa-gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 10px;
+    }
+    
+    .mspa-gallery-title {
+        font-size: 1.5rem;
+    }
+    
+    .mspa-booking-section {
+        padding: 20px;
+    }
+}
+
+/* Оптимизированные анимации */
+@keyframes mspaFadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(5px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.mspa-gallery-item {
+    animation: mspaFadeIn 0.2s ease forwards;
+    will-change: transform, opacity; /* Оптимизация для GPU */
+}
+
+/* Анимация модального окна */
+@keyframes mspaModalFadeIn {
+    from { 
+        opacity: 0; 
+        transform: scale(0.9);
+    }
+    to { 
+        opacity: 1; 
+        transform: scale(1);
+    }
+}
+
+.mspa-modal {
+    animation: mspaModalFadeIn 0.2s ease;
+}
+
+.mspa-modal-image {
+    will-change: opacity, transform; /* Оптимизация для GPU */
+    backface-visibility: hidden; /* Улучшение производительности */
+}
+
+/* Плавные переходы для кнопок */
+.mspa-nav-btn {
+    will-change: transform, background-color;
+    transition: all 0.2s ease;
+}
+
+.mspa-gallery-item {
+    will-change: transform, box-shadow;
+    transition: all 0.2s ease;
+}
+</style>
+
+<script>
+// Уникальные скрипты для MSPA галереи
+(function() {
+    'use strict';
+    
+    // Массив с данными фотографий
+    const mspaPhotos = [
+        { mini: 'https://spa38.ru/uploads/foto4/mini/spa381.jpg', full: 'https://spa38.ru/uploads/foto4/spa381.jpg', title: 'СПА салон' },
+        { mini: 'https://spa38.ru/uploads/foto4/mini/spa382.jpg', full: 'https://spa38.ru/uploads/foto4/spa382.jpg', title: 'СПА салон' },
+        { mini: 'https://spa38.ru/uploads/foto4/mini/spa383.jpg', full: 'https://spa38.ru/uploads/foto4/spa383.jpg', title: 'СПА салон' },
+        { mini: 'https://spa38.ru/uploads/foto4/mini/spa384.jpg', full: 'https://spa38.ru/uploads/foto4/spa384.jpg', title: 'СПА салон' },
+        { mini: 'https://spa38.ru/uploads/foto4/mini/spa385.jpg', full: 'https://spa38.ru/uploads/foto4/spa385.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto3/mini/spa-irkutsk-mesto-pod-solncem-01.jpg', full: '/uploads/foto3/spa-irkutsk-mesto-pod-solncem-01.jpg', title: 'СПА Место Под Солнцем' },
+        { mini: '/uploads/foto3/mini/spa-irkutsk-mesto-pod-solncem-02.jpg', full: '/uploads/foto3/spa-irkutsk-mesto-pod-solncem-02.jpg', title: 'СПА Место Под Солнцем' },
+        { mini: '/uploads/foto3/mini/spa-irkutsk-mesto-pod-solncem-03.jpg', full: '/uploads/foto3/spa-irkutsk-mesto-pod-solncem-03.jpg', title: 'СПА Место Под Солнцем' },
+        { mini: '/uploads/foto3/mini/spa-irkutsk-mesto-pod-solncem-04.jpg', full: '/uploads/foto3/spa-irkutsk-mesto-pod-solncem-04.jpg', title: 'СПА Место Под Солнцем' },
+        { mini: '/uploads/foto3/mini/spa-irkutsk-mesto-pod-solncem-05.jpg', full: '/uploads/foto3/spa-irkutsk-mesto-pod-solncem-05.jpg', title: 'СПА Место Под Солнцем' },
+        { mini: '/uploads/foto3/mini/spa-irkutsk-mesto-pod-solncem-06.jpg', full: '/uploads/foto3/spa-irkutsk-mesto-pod-solncem-06.jpg', title: 'СПА Место Под Солнцем' },
+        { mini: '/uploads/foto2/mini/spa-salon-11.jpg', full: '/uploads/foto2/spa-salon-11.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-12.jpg', full: '/uploads/foto2/spa-salon-12.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-13.jpg', full: '/uploads/foto2/spa-salon-13.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-14.jpg', full: '/uploads/foto2/spa-salon-14.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-15.jpg', full: '/uploads/foto2/spa-salon-15.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-16.jpg', full: '/uploads/foto2/spa-salon-16.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-17.jpg', full: '/uploads/foto2/spa-salon-17.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-18.jpg', full: '/uploads/foto2/spa-salon-18.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-19.jpg', full: '/uploads/foto2/spa-salon-19.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-20.jpg', full: '/uploads/foto2/spa-salon-20.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-21.jpg', full: '/uploads/foto2/spa-salon-21.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-22.jpg', full: '/uploads/foto2/spa-salon-22.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-23.jpg', full: '/uploads/foto2/spa-salon-23.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-24.jpg', full: '/uploads/foto2/spa-salon-24.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-25.jpg', full: '/uploads/foto2/spa-salon-25.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-26.jpg', full: '/uploads/foto2/spa-salon-26.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-27.jpg', full: '/uploads/foto2/spa-salon-27.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-28.jpg', full: '/uploads/foto2/spa-salon-28.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-29.jpg', full: '/uploads/foto2/spa-salon-29.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto2/mini/spa-salon-30.jpg', full: '/uploads/foto2/spa-salon-30.jpg', title: 'СПА салон' },
+        { mini: '/uploads/foto/mini/dsc_01.jpg', full: '/uploads/foto/dsc_01.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_02.jpg', full: '/uploads/foto/dsc_02.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_03.jpg', full: '/uploads/foto/dsc_03.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_04.jpg', full: '/uploads/foto/dsc_04.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_05.jpg', full: '/uploads/foto/dsc_05.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_06.jpg', full: '/uploads/foto/dsc_06.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_07.jpg', full: '/uploads/foto/dsc_07.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_08.jpg', full: '/uploads/foto/dsc_08.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_09.jpg', full: '/uploads/foto/dsc_09.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_10.jpg', full: '/uploads/foto/dsc_10.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_11.jpg', full: '/uploads/foto/dsc_11.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_12.jpg', full: '/uploads/foto/dsc_12.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_13.jpg', full: '/uploads/foto/dsc_13.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_14.jpg', full: '/uploads/foto/dsc_14.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_15.jpg', full: '/uploads/foto/dsc_15.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_16.jpg', full: '/uploads/foto/dsc_16.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_17.jpg', full: '/uploads/foto/dsc_17.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_18.jpg', full: '/uploads/foto/dsc_18.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_19.jpg', full: '/uploads/foto/dsc_19.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_20.jpg', full: '/uploads/foto/dsc_20.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_21.jpg', full: '/uploads/foto/dsc_21.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_22.jpg', full: '/uploads/foto/dsc_22.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_23.jpg', full: '/uploads/foto/dsc_23.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_24.jpg', full: '/uploads/foto/dsc_24.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_25.jpg', full: '/uploads/foto/dsc_25.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_26.jpg', full: '/uploads/foto/dsc_26.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_27.jpg', full: '/uploads/foto/dsc_27.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_28.jpg', full: '/uploads/foto/dsc_28.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_29.jpg', full: '/uploads/foto/dsc_29.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_30.jpg', full: '/uploads/foto/dsc_30.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_31.jpg', full: '/uploads/foto/dsc_31.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_32.jpg', full: '/uploads/foto/dsc_32.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_33.jpg', full: '/uploads/foto/dsc_33.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_34.jpg', full: '/uploads/foto/dsc_34.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_35.jpg', full: '/uploads/foto/dsc_35.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_36.jpg', full: '/uploads/foto/dsc_36.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_37.jpg', full: '/uploads/foto/dsc_37.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_38.jpg', full: '/uploads/foto/dsc_38.jpg', title: 'СПА процедуры' },
+        { mini: '/uploads/foto/mini/dsc_39.jpg', full: '/uploads/foto/dsc_39.jpg', title: 'СПА процедуры' }
+    ];
+
+    let mspaCurrentImageIndex = 0;
+    let mspaTouchStartX = 0;
+    let mspaTouchStartY = 0;
+    let mspaTouchEndX = 0;
+    let mspaTouchEndY = 0;
+    let mspaImageCache = new Map(); // Кэш для предзагруженных изображений
+    let mspaIsChanging = false; // Флаг для предотвращения множественных переключений
+
+    // Предзагрузка изображения
+    function mspaPreloadImage(url) {
+        return new Promise((resolve, reject) => {
+            if (mspaImageCache.has(url)) {
+                resolve(mspaImageCache.get(url));
+                return;
+            }
+            
+            const img = new Image();
+            img.onload = function() {
+                mspaImageCache.set(url, img);
+                resolve(img);
+            };
+            img.onerror = function() {
+                reject(new Error('Failed to load image: ' + url));
+            };
+            img.src = url;
+        });
+    }
+
+    // Предзагрузка соседних изображений
+    function mspaPreloadAdjacentImages(currentIndex) {
+        const indices = [
+            currentIndex - 1 >= 0 ? currentIndex - 1 : mspaPhotos.length - 1,
+            currentIndex + 1 < mspaPhotos.length ? currentIndex + 1 : 0
+        ];
+        
+        indices.forEach(index => {
+            const photo = mspaPhotos[index];
+            if (photo && photo.full) {
+                mspaPreloadImage(photo.full).catch(() => {
+                    console.warn('Failed to preload image:', photo.full);
+                });
+            }
+        });
+    }
+
+    // Создание галереи
+    function mspaCreateGallery() {
+        const gallery = document.getElementById('mspaGalleryGrid');
+        if (!gallery) return;
+        
+        mspaPhotos.forEach((photo, index) => {
+            const item = document.createElement('div');
+            item.className = 'mspa-gallery-item';
+            item.onclick = function() { mspaOpenModal(index); };
+            
+            const img = document.createElement('img');
+            img.src = photo.mini;
+            img.alt = photo.title;
+            img.loading = 'lazy';
+            
+            // Улучшенная обработка ошибок загрузки
+            img.onerror = function() {
+                this.style.display = 'none';
+                item.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100%;color:#999;font-size:14px;background:#f5f5f5;border-radius:15px;">Фото недоступно</div>';
+                item.style.cursor = 'default';
+                item.onclick = null; // Убираем возможность клика на недоступное фото
+            };
+            
+            item.appendChild(img);
+            gallery.appendChild(item);
+        });
+    }
+
+    // Открытие модального окна
+    function mspaOpenModal(index) {
+        mspaCurrentImageIndex = index;
+        const modal = document.getElementById('mspaImageModal');
+        const modalImg = document.getElementById('mspaModalImage');
+        const counter = document.getElementById('mspaImageCounter');
+        
+        if (modal && modalImg && counter) {
+            // Очищаем предыдущее изображение перед показом нового
+            modalImg.src = '';
+            modalImg.alt = '';
+            modalImg.style.opacity = '0';
+            
+            // Удаляем возможные сообщения об ошибках
+            const existingError = modalImg.parentNode.querySelector('div[style*="color:white"]');
+            if (existingError) {
+                existingError.remove();
+            }
+            
+            // Сначала показываем модальное окно
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+            
+            // Загружаем изображение с кэша или предзагружаем
+            mspaPreloadImage(mspaPhotos[index].full).then(() => {
+                modalImg.src = mspaPhotos[index].full;
+                modalImg.alt = mspaPhotos[index].title;
+                modalImg.style.opacity = '1';
+            }).catch(() => {
+                // Fallback с обработкой ошибок
+                modalImg.onerror = function() {
+                    this.style.display = 'none';
+                    const errorDiv = document.createElement('div');
+                    errorDiv.innerHTML = '<div style="color:white;font-size:18px;text-align:center;padding:40px;">Фото недоступно</div>';
+                    errorDiv.style.cssText = 'display:flex;align-items:center;justify-content:center;height:100%;';
+                    this.parentNode.appendChild(errorDiv);
+                };
+                modalImg.src = mspaPhotos[index].full;
+                modalImg.alt = mspaPhotos[index].title;
+                modalImg.style.opacity = '1';
+            });
+            
+            counter.textContent = `${index + 1} / ${mspaPhotos.length}`;
+            
+            // Предзагружаем соседние изображения
+            mspaPreloadAdjacentImages(index);
+            
+            // Добавляем touch события для swipe
+            modal.addEventListener('touchstart', mspaTouchStart, { passive: false });
+            modal.addEventListener('touchend', mspaTouchEnd, { passive: false });
+        }
+    }
+
+    // Закрытие модального окна
+    function mspaCloseModal() {
+        const modal = document.getElementById('mspaImageModal');
+        const modalImg = document.getElementById('mspaModalImage');
+        
+        if (modal) {
+            // Скрываем изображение и очищаем src для предотвращения показа старого фото
+            if (modalImg) {
+                modalImg.style.opacity = '0';
+                modalImg.src = '';
+                modalImg.alt = '';
+            }
+            
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            
+            // Убираем touch события
+            modal.removeEventListener('touchstart', mspaTouchStart);
+            modal.removeEventListener('touchend', mspaTouchEnd);
+            
+            // Очищаем кэш изображений для экономии памяти (оставляем только текущее и соседние)
+            if (mspaImageCache.size > 10) {
+                const currentPhoto = mspaPhotos[mspaCurrentImageIndex];
+                const prevPhoto = mspaPhotos[mspaCurrentImageIndex - 1 >= 0 ? mspaCurrentImageIndex - 1 : mspaPhotos.length - 1];
+                const nextPhoto = mspaPhotos[mspaCurrentImageIndex + 1 < mspaPhotos.length ? mspaCurrentImageIndex + 1 : 0];
+                
+                mspaImageCache.clear();
+                if (currentPhoto) mspaPreloadImage(currentPhoto.full);
+                if (prevPhoto) mspaPreloadImage(prevPhoto.full);
+                if (nextPhoto) mspaPreloadImage(nextPhoto.full);
+            }
+            
+            // Сбрасываем флаг переключения
+            mspaIsChanging = false;
+        }
+    }
+
+    // Touch события для swipe навигации
+    function mspaTouchStart(event) {
+        mspaTouchStartX = event.changedTouches[0].screenX;
+        mspaTouchStartY = event.changedTouches[0].screenY;
+    }
+
+    function mspaTouchEnd(event) {
+        mspaTouchEndX = event.changedTouches[0].screenX;
+        mspaTouchEndY = event.changedTouches[0].screenY;
+        mspaHandleSwipe();
+    }
+
+    function mspaHandleSwipe() {
+        const diffX = mspaTouchStartX - mspaTouchEndX;
+        const diffY = mspaTouchStartY - mspaTouchEndY;
+        const minSwipeDistance = 30; // Уменьшаем порог для более чувствительного swipe
+
+        // Проверяем, что это горизонтальный swipe
+        if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > minSwipeDistance) {
+            if (diffX > 0) {
+                // Swipe влево - следующее фото
+                mspaChangeImage(1);
+            } else {
+                // Swipe вправо - предыдущее фото
+                mspaChangeImage(-1);
+            }
+        }
+        // Вертикальный swipe вниз (закрытие) - увеличиваем порог
+        else if (Math.abs(diffY) > Math.abs(diffX) && diffY < -minSwipeDistance * 1.5) {
+            mspaCloseModal();
+        }
+    }
+
+    // Переключение изображений с плавной анимацией
+    function mspaChangeImage(direction) {
+        // Предотвращаем множественные переключения
+        if (mspaIsChanging) return;
+        mspaIsChanging = true;
+        
+        mspaCurrentImageIndex += direction;
+        
+        if (mspaCurrentImageIndex >= mspaPhotos.length) {
+            mspaCurrentImageIndex = 0;
+        } else if (mspaCurrentImageIndex < 0) {
+            mspaCurrentImageIndex = mspaPhotos.length - 1;
+        }
+        
+        const modalImg = document.getElementById('mspaModalImage');
+        const counter = document.getElementById('mspaImageCounter');
+        
+        if (modalImg && counter) {
+            // Быстрая смена изображения
+            modalImg.style.opacity = '0.5';
+            
+            // Используем кэш для мгновенного переключения
+            mspaPreloadImage(mspaPhotos[mspaCurrentImageIndex].full).then(() => {
+                modalImg.src = mspaPhotos[mspaCurrentImageIndex].full;
+                modalImg.alt = mspaPhotos[mspaCurrentImageIndex].title;
+                modalImg.style.opacity = '1';
+                mspaIsChanging = false;
+                
+                // Предзагружаем соседние изображения
+                mspaPreloadAdjacentImages(mspaCurrentImageIndex);
+            }).catch(() => {
+                // Fallback если изображение не загрузилось
+                modalImg.src = mspaPhotos[mspaCurrentImageIndex].full;
+                modalImg.alt = mspaPhotos[mspaCurrentImageIndex].title;
+                modalImg.style.opacity = '1';
+                mspaIsChanging = false;
+            });
+            
+            counter.textContent = `${mspaCurrentImageIndex + 1} / ${mspaPhotos.length}`;
+        } else {
+            mspaIsChanging = false;
+        }
+    }
+
+    // Глобальные функции для onclick
+    window.mspaOpenModal = mspaOpenModal;
+    window.mspaCloseModal = mspaCloseModal;
+    window.mspaChangeImage = mspaChangeImage;
+
+    // Закрытие по клику вне изображения
+    document.addEventListener('click', function(event) {
+        const modal = document.getElementById('mspaImageModal');
+        
+        // Проверяем, что модальное окно открыто
+        if (modal && modal.style.display === 'block') {
+            // Проверяем, что клик не по изображению, кнопкам навигации, закрытию или счетчику
+            if (event.target === modal || 
+                event.target.classList.contains('mspa-modal') ||
+                (event.target.parentNode && event.target.parentNode.classList.contains('mspa-modal-content') && 
+                 !event.target.classList.contains('mspa-modal-image') &&
+                 !event.target.classList.contains('mspa-nav-btn') &&
+                 !event.target.classList.contains('mspa-close') &&
+                 !event.target.classList.contains('mspa-image-counter'))) {
+                mspaCloseModal();
+            }
+        }
+    });
+
+    // Расширенная навигация с клавиатуры
+    document.addEventListener('keydown', function(event) {
+        const modal = document.getElementById('mspaImageModal');
+        if (modal && modal.style.display === 'block') {
+            switch(event.key) {
+                case 'Escape':
+                    mspaCloseModal();
+                    break;
+                case 'ArrowLeft':
+                case 'a':
+                case 'A':
+                    mspaChangeImage(-1);
+                    break;
+                case 'ArrowRight':
+                case 'd':
+                case 'D':
+                    mspaChangeImage(1);
+                    break;
+                case ' ': // Пробел
+                    event.preventDefault();
+                    mspaChangeImage(1);
+                    break;
+                case 'Home':
+                    mspaOpenModal(0);
+                    break;
+                case 'End':
+                    mspaOpenModal(mspaPhotos.length - 1);
+                    break;
+            }
+        }
+    });
+
+    // Клик по изображению для закрытия (альтернативный способ)
+    let mspaClickTimeout = null;
+    document.addEventListener('click', function(event) {
+        const modalImg = document.getElementById('mspaModalImage');
+        
+        if (event.target === modalImg && modalImg.style.display !== 'none') {
+            // Предотвращаем множественные клики
+            if (mspaClickTimeout) {
+                clearTimeout(mspaClickTimeout);
+            }
+            mspaClickTimeout = setTimeout(() => {
+                mspaCloseModal();
+                mspaClickTimeout = null;
+            }, 100);
+        }
+    });
+
+    // Двойной клик для закрытия (дополнительно)
+    document.addEventListener('dblclick', function(event) {
+        const modal = document.getElementById('mspaImageModal');
+        const modalImg = document.getElementById('mspaModalImage');
+        
+        if (event.target === modalImg) {
+            mspaCloseModal();
+        }
+    });
+
+    // Инициализация галереи после загрузки DOM
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', mspaCreateGallery);
+    } else {
+        mspaCreateGallery();
+    }
+
+    // Добавляем обработчик клика на модальное окно для закрытия
+    document.addEventListener('DOMContentLoaded', function() {
+        const modal = document.getElementById('mspaImageModal');
+        if (modal) {
+            modal.addEventListener('click', function(event) {
+                // Если клик по самому модальному окну (фону), закрываем
+                if (event.target === modal) {
+                    mspaCloseModal();
+                }
+            });
+        }
+    });
+
+})();
+</script>
+
+";}}

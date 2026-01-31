@@ -1,0 +1,44 @@
+1769797412TS--->s:5783:"_serialize_a:2:{s:3:"faq";s:1:"4";i:4;a:57:{s:7:"page_id";s:1:"4";s:12:"page_type_id";s:1:"2";s:14:"page_id_parent";s:1:"0";s:13:"page_id_autor";s:1:"1";s:10:"page_title";s:68:"Отвечаем на самые популярные вопросы";s:12:"page_content";s:3033:"<h1>Отвечаем на самые популярные вопросы</h1>
+
+<div class="fag1">
+<p><b>Вопрос:</b> Нужно ли записываться заранее или можно прийти в любое время?</p>
+<p><b>Ответ:</b> Лучше записываться за несколько дней, чтобы точно успеть. В случае, если вы случайно оказались рядом, а у нас есть свободные места - можно прийти, мы вас примем.</p>
+</div>
+
+<div class="fag2">
+<p><b>Вопрос:</b> Что входит в посещение спа-зоны?</p>
+<p><b>Ответ:</b> В спа-зоне есть бассейн с гидромассажем, шезлонги, 2 хаммама, 2 сауны. Вы оплачиваете желаемое количество часов и наслаждаетесь!</p>
+</div>
+
+<div class="fag1">
+<p><b>Вопрос:</b> Что нужно взять с собой?</p>
+<p><b>Ответ:</b> Мы предлагаем бесплатные тапочки и маленькое полотенце. Большое полотенце, халаты и парео можно взять в аренду, либо принести свои. Не забудьте купальник!</p>
+</div>
+
+<div class="fag2">
+<p><b>Вопрос:</b> А мы можем быть одни в спа-зоне?</p>
+<p><b>Ответ:</b> Если хотите побыть только со своей половинкой или компанией, то можно взять спа-зону в аренду. 6000 в час в будний день, 7000 в выходной.</p>
+</div>
+
+<div class="fag1">
+<p><b>Вопрос:</b> Можно ли взять с собой еду и напитки или можно заказать у вас?</p>
+<p><b>Ответ:</b> Да, у нас прекрасное меню, где большой выбор чаёв, молочных коктейлей, лимонадов и разнообразных блюд! Со своей едой и напитками приходить запрещено. Также у нас есть удобные столики, как в релакс-зоне, так и за ее пределами.</p>
+</div>
+
+
+<div style="margin-top: 40px;">
+<h2>Остались ещё вопросы? Пишите: </h2>	
+</div>
+
+
+<div id="form_149067_1"></div>
+<script>
+   (function (d, w, c) {
+       (w[c] = w[c] || []).push({formId:149067,host:"formdesigner.ru",formHeight:100, el: "form_149067_1",center: 1,scroll: 0});
+       var s = d.createElement("script"), g = "getElementsByTagName";
+       s.type = "text/javascript"; s.charset="UTF-8"; s.async = true;
+       s.src = (d.location.protocol == "https:" ? "https:" : "http:")+"//formdesigner.ru/js/iform.js?v=0.0.3";
+       var h=d[g]("head")[0] || d[g]("body")[0];
+       h.appendChild(s);
+   })(document, window, "fdforms");
+</script>";s:13:"page_content2";N;s:17:"page_date_publish";s:19:"2025-10-07 14:44:31";s:14:"page_date_dead";s:19:"2008-01-01 00:00:00";s:18:"page_last_modified";s:19:"2025-10-07 14:44:31";s:11:"page_status";s:7:"publish";s:15:"page_menu_order";s:1:"0";s:9:"page_slug";s:3:"faq";s:15:"page_view_count";s:3:"360";s:11:"page_rating";s:1:"0";s:17:"page_rating_count";s:1:"0";s:13:"page_password";s:0:"";s:18:"page_comment_allow";s:1:"0";s:15:"page_ping_allow";s:1:"0";s:15:"page_feed_allow";s:1:"0";s:19:"page_min_user_level";s:1:"0";s:16:"page_allow_group";s:1:"0";s:9:"page_lang";s:0:"";s:8:"users_id";s:1:"1";s:11:"users_login";s:5:"admin";s:14:"users_password";s:32:"f90f7504fbbdf227c2c3bbde1edf166d";s:15:"users_levels_id";s:2:"10";s:15:"users_groups_id";s:1:"1";s:16:"users_first_name";s:0:"";s:15:"users_last_name";s:0:"";s:9:"users_nik";s:5:"admin";s:20:"users_count_comments";s:1:"0";s:9:"users_icq";s:0:"";s:11:"users_email";s:18:"sibweb38@gmail.com";s:9:"users_url";s:0:"";s:9:"users_msn";s:0:"";s:11:"users_jaber";s:0:"";s:11:"users_skype";s:0:"";s:18:"users_date_registr";s:19:"2025-10-07 17:37:30";s:16:"users_date_birth";s:19:"1970-01-01 00:00:00";s:16:"users_last_visit";s:19:"2026-01-22 11:36:56";s:16:"users_avatar_url";s:0:"";s:17:"users_description";s:0:"";s:17:"users_ip_register";s:9:"127.0.0.1";s:17:"users_show_smiles";s:1:"1";s:21:"users_show_wis_editor";s:1:"1";s:15:"users_time_zone";s:4:"7200";s:14:"users_language";s:2:"ru";s:11:"users_skins";s:0:"";s:12:"users_notify";s:1:"0";s:16:"users_admin_note";s:0:"";s:21:"users_activate_string";s:0:"";s:18:"users_activate_key";s:0:"";s:11:"users_rules";N;s:14:"page_type_name";s:6:"static";s:14:"page_type_desc";s:37:"Постоянные страницы";s:9:"page_meta";a:6:{s:5:"title";s:109:"Ответы на самые популярные вопросы от СПА Место под солнцем";s:11:"description";s:428:"Вопрос: Нужно ли записываться заранее или можно прийти в любое время? Ответ: Лучше записываться за несколько дней, чтобы точно успеть. В случае, если вы случайно оказались рядом, а у нас есть свободные места - можно прийти, мы вас примем.";s:15:"info-top-custom";s:11:"no-info.php";s:14:"parser_content";s:4:"none";s:17:"page_css_profiles";s:4:"none";s:21:"show_page_other_pages";s:1:"1";}}}";
